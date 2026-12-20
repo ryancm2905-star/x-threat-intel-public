@@ -42,7 +42,7 @@ jobs:
           TELEGRAM_CHAT_ID_EXTRA: ${{ secrets.TELEGRAM_CHAT_ID_EXTRA }}
           BLUESKY_IDENTIFIER: ${{ secrets.BLUESKY_IDENTIFIER }}
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
-          LLM_BACKEND: "gemini"
+          LLM_BACKEND: "groq"
           LLM_FALLBACK_ORDER: "groq,openai"
           ENABLE_LLM: "true"
           PYTHONUTF8: "1"

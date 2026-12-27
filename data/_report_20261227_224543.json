@@ -1,0 +1,3313 @@
+{
+  "generated_at": "2026-12-27T22:45:27.422861",
+  "total_tweets": 140,
+  "total_targets": 70,
+  "keyword_summary": [
+    {
+      "target": "Cyberattack",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:27:31.637260",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "CVE",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 1,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:27:41.201015",
+      "platform": "x",
+      "top_users": [
+        [
+          "@OferR42023",
+          1
+        ]
+      ],
+      "hashtags": [],
+      "sample_texts": [
+        "A contributor's 'detect changed job scripts' patch put a root backdoor in Debian's anacron that went"
+      ],
+      "sample_tweets": [
+        {
+          "text": "A contributor's 'detect changed job scripts' patch put a root backdoor in Debian's anacron that went unnoticed for a year (CVE-2026-159651). Stable and LTS releases were never affected. Does your team review small feature patches in packages it depends on?",
+          "username": "OferR42023",
+          "link": "https://twitter.com/OferR42023/status/2137175857072627750#m",
+          "date": "Dec 27, 2026 · 1:16 PM UTC",
+          "platform": "x"
+        }
+      ]
+    },
+    {
+      "target": "MITRE ATT&CK",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:28:05.293907",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "exploit",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:28:29.356167",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "RipperSec",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:28:53.460976",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "DDoS Korea",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:29:17.477670",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "MegaMedusa",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:29:41.590258",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "Lazarus Group",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:29:50.782885",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "APT28",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:30:14.865928",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "ransomware Korea",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:30:38.845319",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "한국 해킹",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:31:02.933002",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "cyber attack",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:31:27.012753",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "malware",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 10,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:31:36.545727",
+      "platform": "x",
+      "top_users": [
+        [
+          "@AheadTechie",
+          2
+        ],
+        [
+          "@CysecIn",
+          2
+        ],
+        [
+          "@Summerskyg",
+          1
+        ]
+      ],
+      "hashtags": [
+        "CyberSecurity",
+        "CyberSecurity",
+        "SnapchatHack",
+        "Snapchat",
+        "GitHub"
+      ],
+      "sample_texts": [
+        "There are three things I LOVE to combine.  - Blackmail - Poppers - phone/pc control   Is there any g",
+        "Facts, people scroll past changelogs now and stop for stories.   Just followed back.  Would drop my "
+      ],
+      "sample_tweets": [
+        {
+          "text": "There are three things I LOVE to combine.  - Blackmail - Poppers - phone/pc control   Is there any greater rush than me snooping through your computer, uploading malware and spyware, while all you can do is sniff and edge your brain to mush?  I didn't think so......",
+          "username": "Summerskyg",
+          "link": "https://twitter.com/Summerskyg/status/2137302018779906485#m",
+          "date": "Dec 27, 2026 · 9:38 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "Facts, people scroll past changelogs now and stop for stories.   Just followed back.  Would drop my LinkedIn here, but X treats those links like malware. Sending you a DM instead.",
+          "username": "hossainfoysalt",
+          "link": "https://twitter.com/hossainfoysalt/status/2137201455874642098#m",
+          "date": "Dec 27, 2026 · 2:58 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🚨AI is changing cybersecurity—and hackers are getting smarter, faster and more dangerous.  From AI-powered phishing and deepfake scams to automated attacks and intelligent malware, here are 15 cybersecurity threats you need to know about.  medium.com/techieahead/ai-is… #CyberSecurity",
+          "username": "AheadTechie",
+          "link": "https://twitter.com/AheadTechie/status/2137163998466629831#m",
+          "date": "Dec 27, 2026 · 12:29 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🚨AI is changing cybersecurity—and hackers are getting smarter, faster and more dangerous.  From AI-powered phishing and deepfake scams to automated attacks and intelligent malware, here are 15 cybersecurity threats you need to know about.  medium.com/techieahead/ai-is… #CyberSecurity",
+          "username": "AheadTechie",
+          "link": "https://twitter.com/AheadTechie/status/2137163800759701615#m",
+          "date": "Dec 27, 2026 · 12:28 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "t.me/fastaccess18 #SnapchatHack — Hacker Leaked #Snapchat Source Code On #GitHub buff.ly/2OjVbz2 #CyberSecurity #infosec #AI #Malware #Fintech #Blockchain #Chatbots @reach2ratan #Bigdata #datascience #Privacy #Privacymatters #hack #hacking",
+          "username": "Stacy8krs",
+          "link": "https://twitter.com/Stacy8krs/status/2137161584677965867#m",
+          "date": "Dec 27, 2026 · 12:20 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "Makes sense. Screenshots, malware and browser caching are exactly what I’d want to see before trying it. Good luck with it!",
+          "username": "ChuahSHEN1",
+          "link": "https://twitter.com/ChuahSHEN1/status/2137130618567958934#m",
+          "date": "Dec 27, 2026 · 10:17 AM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "not front and center on the landing page yet, mostly tucked in the faq (screenshots, malware, browser caching). putting a short version right on the main page makes more sense",
+          "username": "PhantomChatDev",
+          "link": "https://twitter.com/PhantomChatDev/status/2137067422188437787#m",
+          "date": "Dec 27, 2026 · 6:05 AM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "Business owners: 82% of what CrowdStrike caught last year had no malware in it. Antivirus had nothing to find.  If somebody logs in tonight with your bookkeeper's password, who would notice?",
+          "username": "CysecIn",
+          "link": "https://twitter.com/CysecIn/status/2136922231267835937#m",
+          "date": "Dec 26, 2026 · 8:28 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "Audit question for January: 82% of CrowdStrike's 2025 detections had no malware in them.  If the control on paper is \"antivirus installed\", what does it say about a valid password used at 2 AM?",
+          "username": "CysecIn",
+          "link": "https://twitter.com/CysecIn/status/2136922097826123849#m",
+          "date": "Dec 26, 2026 · 8:28 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "I made antiSE: a free, open source tool that checks Gmail for phishing and malware.  It runs in Docker on your own computer and says in plain words why an email looks suspicious.  Early version, built with Claude. Feedback welcome!  github.com/mifnaufal/antiSE",
+          "username": "HdNaufal68605",
+          "link": "https://twitter.com/HdNaufal68605/status/2136774797136896286#m",
+          "date": "Dec 26, 2026 · 10:43 AM UTC",
+          "platform": "x"
+        }
+      ]
+    },
+    {
+      "target": "ZeroDay",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:32:00.636074",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "0-day",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:32:24.711782",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "vulnerability",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:32:48.806530",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "취약점",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:33:12.875622",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "해킹",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:33:36.978189",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "랜섬웨어",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:34:01.041391",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "DDoS",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:34:25.122779",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "디도스",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:34:49.219454",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "사이버 공격",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:35:13.273040",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "사이버 위협",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:35:37.380906",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "사이버 보안",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:36:01.486077",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "정보 유출",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:36:25.558335",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "DFIR",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:36:49.680039",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "디지털 포렌식",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:36:58.971777",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "incident response",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 1,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:37:08.901190",
+      "platform": "x",
+      "top_users": [
+        [
+          "@raghustwt",
+          1
+        ]
+      ],
+      "hashtags": [],
+      "sample_texts": [
+        "Because AI-written code still needs humans who understand secure architecture, threat modelling and "
+      ],
+      "sample_tweets": [
+        {
+          "text": "Because AI-written code still needs humans who understand secure architecture, threat modelling and incident response. India already faces ~50% more cyberattacks than the global average. Under-investing in skilled cyber talent is exactly how those numbers stay high.",
+          "username": "raghustwt",
+          "link": "https://twitter.com/raghustwt/status/2136825217150521547#m",
+          "date": "Dec 26, 2026 · 2:03 PM UTC",
+          "platform": "x"
+        }
+      ]
+    },
+    {
+      "target": "사이버 인텔리전스",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:37:32.992034",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "threat intelligence",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 1,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:37:42.488984",
+      "platform": "x",
+      "top_users": [
+        [
+          "@saberboukhriss",
+          1
+        ]
+      ],
+      "hashtags": [],
+      "sample_texts": [
+        "Tired of checking a dozen websites to keep up with cybersecurity?  CyberFeed brings security news, C"
+      ],
+      "sample_tweets": [
+        {
+          "text": "Tired of checking a dozen websites to keep up with cybersecurity?  CyberFeed brings security news, CVEs, and threat intelligence together in one feed.  Less searching. More staying ahead.  cyberfeed.saber.tn",
+          "username": "saberboukhriss",
+          "link": "https://twitter.com/saberboukhriss/status/2137171785007137072#m",
+          "date": "Dec 27, 2026 · 1:00 PM UTC",
+          "platform": "x"
+        }
+      ]
+    },
+    {
+      "target": "악성코드",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:37:52.154341",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "APT",
+      "type": "keyword",
+      "group": "security_threats",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:38:16.236559",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "Cyberattack",
+      "type": "keyword",
+      "group": "custom",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:38:41.089468",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "noname057",
+      "type": "keyword",
+      "group": "noname_watch",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:39:05.160123",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "ddosia",
+      "type": "keyword",
+      "group": "noname_watch",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:39:29.284631",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "OpSouthKorea",
+      "type": "keyword",
+      "group": "noname_watch",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:39:53.407289",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "FuckEastwood",
+      "type": "keyword",
+      "group": "noname_watch",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:40:17.482618",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "TimeOfRetribution",
+      "type": "keyword",
+      "group": "noname_watch",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:40:41.615181",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    }
+  ],
+  "account_summary": [
+    {
+      "target": "HalcyonAi",
+      "type": "account",
+      "group": "threat_intel",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:41:09.288122",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "DarkWebInformer",
+      "type": "account",
+      "group": "threat_intel",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:41:36.775921",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "MonThreat",
+      "type": "account",
+      "group": "threat_intel",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:42:04.279940",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "DailyDarkWeb",
+      "type": "account",
+      "group": "threat_intel",
+      "tweet_count": 20,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:42:15.287188",
+      "platform": "x",
+      "top_users": [
+        [
+          "@DailyDarkWeb",
+          20
+        ]
+      ],
+      "hashtags": [
+        "DDW",
+        "DarkWeb",
+        "France",
+        "DataBreach",
+        "RealEstate"
+      ],
+      "sample_texts": [
+        "🇫🇷 🚨 FRANCE: ACTOR CLAIMS SALE OF 1.2 MILLION-LINE TWIMMO DATABASE, INCLUDING ID CARDS FROM REAL EST",
+        "🇰🇭 🚨 CAMBODIA: \"KODOT\" ACTOR CLAIMS 32GB MINISTRY OF INTERIOR LEAK COVERING 10,280 POLICE AND CIVIL "
+      ],
+      "sample_tweets": [
+        {
+          "text": "🇫🇷 🚨 FRANCE: ACTOR CLAIMS SALE OF 1.2 MILLION-LINE TWIMMO DATABASE, INCLUDING ID CARDS FROM REAL ESTATE FILES  An actor using the \"Chimera\" handle is offering on an underground forum what it says is a database taken from Twimmo, a French software provider used by real estate agencies to manage clients, listings and files.  The actor claims 1,232,076 lines and 5.4GB of data, with 715,329 phone numbers and 518,686 email addresses covering contacts, property offers, people and agency files. It also advertises a separate 2.48GB folder of 2,172 documents that it says contains identity cards, proof-of-address documents and building paperwork.  A 1,000-record sample was released to back the claim, and the full set is offered to the highest bidder for Monero. The post does not say how the data was obtained.  The claim has not been independently verified, and Twimmo has not commented.  ⚠️ Analyst Note: Real estate files are a goldmine for fraud. If the data is genuine, identity cards and proof-of-address documents tied to property deals could be used for rental and loan fraud, identity theft and convincing phishing that references real transactions.  Agencies that use the platform, and their clients, should be wary of unexpected messages about deposits, contracts or changed bank details. This remains an alleged, unverified claim.  #DDW #DarkWeb #France #DataBreach #RealEstate #CyberSecurity #ThreatIntelligence",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137313729758765298#m",
+          "date": "Dec 27, 2026 · 10:24 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇰🇭 🚨 CAMBODIA: \"KODOT\" ACTOR CLAIMS 32GB MINISTRY OF INTERIOR LEAK COVERING 10,280 POLICE AND CIVIL SERVANTS  An actor using the \"Kodot Operator\" label has posted a thread on an underground forum offering 32GB of data it says was taken from Cambodia's Ministry of Interior (interior[.]gov[.]kh), the ministry that oversees the national police and public administration.  The actor is demanding $20,000 to remove the post while also offering the full dataset for sale at $2,000, which suggests it expects the data to spread whether or not anyone pays.  According to the listing, the dataset holds personnel records for 10,280 civil servants and national police officers, including national ID numbers, dates of birth, blood types, phone numbers, home addresses, ranks, units and service histories. The actor also claims family profiles for each officer, the names of vetting witnesses, 6,848 scanned identity and civil documents, and about six years of daily attendance logs.  The claim has not been independently verified, and the Ministry of Interior has not commented.  ⚠️ Analyst Note: This is the second and much larger claim against the ministry. In October an actor offered HR files for about 1,500 officers. If genuine, a structured database of police personnel, their families and scanned ID documents would be a serious risk for impersonation, targeted phishing and pressure on officers and their relatives.  The pairing of a removal fee with a low sale price points to fast monetisation rather than a private extortion deal. Treat this as an alleged, unverified claim until the ministry or independent researchers confirm it.  #DDW #DarkWeb #Cambodia #DataBreach #Government #CyberSecurity #ThreatIntelligence",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137310589697380418#m",
+          "date": "Dec 27, 2026 · 10:12 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇳🇴 BJØRKLUND CUSTOMER AND SHIPMENT DATA ALLEGEDLY OFFERED FOR SALE  A threat actor on an underground forum claims to be selling customer and parcel shipment datasets allegedly taken from Bjørklund (bjorklund[.]no), a Norwegian jewellery retailer.  The actor claims the dataset includes: * Approximately 149,000 customer records (names, addresses, postal codes, phone numbers, mobile numbers, emails, and order history) * Approximately 429,000 shipment/parcel rows (recipient details, delivery/pickup addresses, signature names, NOK freight/price fields, and delivery geo-coordinates) * Two ~1,000-row CSV samples offered as proof of possession  The claim has not been independently verified.  ⚠️ Analyst Note: The actor claims the breach occurred in December 2026 and is offering a one-time Monero-only sale after the retailer allegedly declined to pay for deletion. While the shipment schema resembles a carrier or EDI integration export, the samples have not been independently validated and Bjørklund has not confirmed an incident. If authentic, exposed consumer addresses, delivery windows, and order details could fuel parcel-themed phishing and smishing in Norway.  Full source & details are in our Subscribers-only post (or subscribe here: x.com/DailyDarkWeb/creator-s…)  #DDW #Norway #Retail #DarkWeb #DataBreach #ThreatIntelligence #CyberSecurity",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137307457521070488#m",
+          "date": "Dec 27, 2026 · 9:59 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇷🇺 🚨 RUSSIAN FIRM R-EST / APLO: 50.7 GB 1C ERP DATABASE ALLEGEDLY OFFERED FOR SALE  A threat actor on an underground forum (bf[.]st) claims to be selling a 50.7 GB archive allegedly exfiltrated from a compromised 1C:Enterprise / MSSQL server belonging to a Russian organization designated as R-EST / Aplo, priced at $700.  The actor claims the archive includes: * 13 databases (6,173 tables), led by a 42.6 GB ERP database * 46,069 outgoing payment documents from 2026 totaling ~8.74 billion RUB * 5,468 counterparties, 8,409 settlement accounts across 83 banks, and 21,099 retail points * Personal data for 6,432 individuals (full name, INN, SNILS, address, phone, email) plus 8,191 partial records * 425 Active Directory accounts, 1C ZUP/BP backups, and 3 CryptoPro ECP electronic-signature containers  ⚠️ Analyst Note: No public sample was posted (proof is offered only via private message), the posting account is marked permanently banned by the forum's anti-abuse system, and the victim naming spans multiple legal entities.  We therefore assess this as an unverified threat-actor claim, NOT confirmation of a breach of R-EST, Aplo, or any named legal entity. If genuine, exposed settlement accounts and active electronic-signature containers would pose heightened invoice-fraud, BEC, and fraudulent-signing risks.  #DDW #DarkWeb #Russia #DataBreach #ThreatIntelligence #CyberSecurity",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137297663964164102#m",
+          "date": "Dec 27, 2026 · 9:20 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇫🇷 🚨 FRANCE: LIMOVA AI SAAS CLIENT DATA AND INTERNAL DOCUMENTS ALLEGEDLY OFFERED FOR SALE  A threat actor on an underground forum claims to be selling internal and client material allegedly taken from Limova (limova[.]ai), a French AI software provider based in Nice.  The actor says the material came from public or unauthenticated endpoints during what it calls a \"read-only audit,\" and states that there is no database dump. The offering is split into four lots priced in Monero.  The actor claims the material includes: * Internal agent documentation, including a system prompt, tool descriptions and dozens of skill files * A price book said to include an unpublished business tier and coupon codes * A roster of 15 active clients in France, Switzerland and Canada, with contact and messaging-integration details * Private client knowledge-base text, including brand, pricing and training documents * A write-up of alleged weaknesses, including unauthenticated file retrieval, an access-control flaw and dangling subdomains  The claim has not been independently verified, and Limova has not confirmed any incident.  ⚠️ Analyst Note: The actor's description of an authorized audit sits uneasily with a paid sale of client documents and contact details. The alleged exposure is modest in volume, covering 15 clients, but client documents combined with business contact details are useful for business email compromise and invoice fraud aimed at those companies. If the dangling subdomain records are real, they could also be used to host phishing pages under the vendor's own domain.  #DDW #DarkWeb #France #AI #DataBreach #CyberSecurity #ThreatIntelligence",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137289987364397476#m",
+          "date": "Dec 27, 2026 · 8:50 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇨🇾 🚨 BANK OF CYPRUS SUSPENDS WEB BANKING AND OTHER SERVICES AFTER SUSPICIOUS ACTIVITY  Bank of Cyprus temporarily suspended online banking and other services after detecting suspicious activity which may be connected to a cyberattack, Cyprus Mail reported on Dec 27, 2026.  The bank said its cybersecurity team acted immediately and successfully contained the incident. It said investigations so far had found no indications of a leak of personal data or unauthorized transactions.  Web Banking, the Joey app and certain insurance services, including the myGenikes App, myEurolife App and myEurolife Portal, were suspended as a precaution. The bank said its mobile banking app is operating normally and that customers can continue to use their cards, including Joey cards.  ⚠️ Analyst Note: The suspension and the bank's containment statement are confirmed. The bank has not confirmed that the suspicious activity was a cyberattack, and it says there are no indications so far of a data leak or unauthorized transactions. The cause and scope remain under investigation.  Status: Confirmed suspension; cyberattack link not confirmed  Source: Cyprus Mail cyprus-mail.com/2026/12/27/b… #DDW #DarkWeb #CyberSecurity #Cyprus #Banking",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137284716588085329#m",
+          "date": "Dec 27, 2026 · 8:29 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇨🇾 🚨 BANK OF CYPRUS SUSPENDS WEB BANKING AND OTHER SERVICES AFTER SUSPICIOUS ACTIVITY  Bank of Cyprus temporarily suspended online banking and other services after detecting suspicious activity which may be connected to a cyberattack, Cyprus Mail reported on Dec 27, 2026.  The bank said its cybersecurity team acted immediately and successfully contained the incident. It said investigations so far had found no indications of a leak of personal data or unauthorized transactions.  Web Banking, the Joey app and certain insurance services, including the myGenikes App, myEurolife App and myEurolife Portal, were suspended as a precaution. The bank said its mobile banking app is operating normally and that customers can continue to use their cards, including Joey cards.  ⚠️ Analyst Note: The suspension and the bank's containment statement are confirmed. The bank has not confirmed that the suspicious activity was a cyberattack, and it says there are no indications so far of a data leak or unauthorized transactions. The cause and scope remain under investigation.  Status: Confirmed suspension; cyberattack link not confirmed  Source: Cyprus Mail cyprus-mail.com/2026/12/27/b… #DDW #DarkWeb #CyberSecurity #Cyprus #Banking",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137283300158767120#m",
+          "date": "Dec 27, 2026 · 8:23 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇯🇵 🚨 CREDIT SAISON CONFIRMS UNAUTHORIZED ACCESS AND POSSIBLE LEAK OF SOME CUSTOMER DATA  Credit Saison said on Dec 27, 2026 that a third party gained unauthorized access to an internal system used to monitor its systems, and that some customer personal information may have leaked.  The company confirmed the unauthorized access on Thursday, Dec 24, and later found that log data and related information used for monitoring had been taken. It estimates the initial access came on Saturday, Nov 28, through an embedded ID that had not been fully disabled. On Dec 1, the intruder added a plugin and tried to obtain cloud credentials, but the company says those attempts failed. Suspicious operations to retrieve log data were seen from Dec 17 to Dec 21. Credit Saison stopped the system and blocked external access on Dec 24.  As of Dec 27, the company listed possible exposure of customer identification numbers for 1,562 people, encrypted email addresses for 172, encrypted addresses for 147, and encrypted names and dates of birth for 4 each, plus one email address and Net Answer ID. It also listed 5,919 service and system tokens, and said authentication tokens for Net Answer, SAISON ID and its official LINE account have been invalidated. The counts overlap and are not a total of affected customers. Credit Saison said it has not confirmed any leak of credit card numbers, expiry dates, PINs or security codes. It plans to notify affected cardholders individually from Dec 28.  ⚠️ Analyst Note: The notice is an official confirmation of unauthorized access and possible data exposure, but the company has not said how many customers are affected in total. Invalidating the service authentication tokens is a precaution, and some customers may need to sign in again. Cardholders should watch for messages impersonating Credit Saison.  Status: Confirmed  Source: saisoncard.co.jp/customer-su… #DDW #DarkWeb #CyberSecurity #Japan #DataBreach",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137277708434538977#m",
+          "date": "Dec 27, 2026 · 8:01 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇰🇷 🚨 SOUTH KOREA OPENS CRIMINAL PROBES INTO HACKS OF FIVE CRITICAL NATIONAL INSTITUTIONS  South Korean investigators have opened preliminary inquiries and formal investigations into a run of hacks against five institutions designated as critical national infrastructure, according to Yonhap reporting carried by The Herald Business and SBS on Dec 27, 2026.  The five targets are the Prosecution Service, the Ministry of Justice, Korea Exchange, Korea Development Bank and the Korea Securities Depository. The intrusions reportedly began on Nov 27 with Korea Exchange's listing disclosure system, followed by Korea Development Bank's retirement pension banking site, the prosecutors' staff welfare portal, the Korea Securities Depository's share registry homepage and the Justice Ministry's electronic travel authorization website. Personal data leaked from each.  The cases are being handled by the High-Tech Crime Investigation Bureau of the Seoul office of the newly launched investigation agency. Investigators used the G7 24/7 Network, a real-time cybercrime cooperation framework covering about 80 countries, to request preservation of access logs tied to overseas IP addresses.  ⚠️ Analyst Note: The probes and the list of institutions are confirmed in Korean media reporting on the investigation. No suspect, group or country has been publicly named, and the overseas IP log requests do not by themselves establish attribution. The volume of personal data leaked at each institution has not been disclosed.  Status: Confirmed (official investigation)  Source: The Herald Business (citing Yonhap) biz.heraldcorp.com/article/1… SBS News news.sbs.co.kr/english/artic… #DDW #DarkWeb #CyberSecurity #SouthKorea #LawEnforcement",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137272079334404410#m",
+          "date": "Dec 27, 2026 · 7:39 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇮🇳 🚨 SARASWAT BANK PUTS ONLINE BANKING AND WEBSITE ON HOLD AFTER A CYBER INCIDENT  Saraswat Bank said on Dec 27, 2026 that its retail and corporate mobile banking, internet banking and website had been temporarily put on hold as a precaution because of a cyber incident, according to a post by the bank quoted by India Today.  The bank said no customer account is impacted and that it will restore the services shortly, after taking the steps needed to safeguard all channels. It has not described the nature of the cyber incident or what caused it.  India Today reported that customers had faced difficulty accessing the bank's digital services, and that some users questioned why the disruption was addressed publicly after a delay.  ⚠️ Analyst Note: The precautionary shutdown is confirmed by the bank's own statement. The bank says customer accounts are not impacted, but it has not said whether any data was accessed or how the incident began. Customers should use official bank channels and treat unexpected messages about the outage with caution.  Status: Confirmed  Source: India Today indiatoday.in/technology/new… #DDW #DarkWeb #CyberSecurity #India #Banking",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137255231868047546#m",
+          "date": "Dec 27, 2026 · 6:32 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇳🇿 🚨 NEW ZEALAND POLICE SAY ATTACKERS RETRIEVED SOME INFORMATION FROM AN EXTERNAL SYSTEM  New Zealand Police chief information officer Matt Winter said suspicious activity was noticed on Christmas Eve on one of the police's externally provided systems, according to RNZ reporting published by the NZ Herald on Dec 27, 2026.  Winter said the vendor, working with the police Cyber Security Centre, shut down the target system and contained the attack. \"We believe we stopped this attack early but that the attackers managed to retrieve some information in that time,\" he said. Police are working to confirm this and to understand the nature of the information. He said police core operational systems were not affected.  RNZ understands the affected system is the Real-time Intelligence Operational Deployment system, known as RIOD, which police describe as supporting event and emergency management, intelligence sharing, deployment and planning. Police and Associate National Security and Intelligence Minister Mark Mitchell said cyber attacks are an ongoing threat and that systems and processes are in place to detect them. Mitchell said he had been assured police acted quickly to contain the threat.  ⚠️ Analyst Note: Police have confirmed suspicious activity, containment, and that attackers managed to retrieve some information. They have not confirmed what that information was. The identification of the system as RIOD is RNZ's reporting, not a name used in the CIO's quoted statement.  Status: Confirmed  Source: NZ Herald / RNZ nzherald.co.nz/nz/hackers-re… #DDW #DarkWeb #CyberSecurity #NewZealand",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137249905634590752#m",
+          "date": "Dec 27, 2026 · 6:11 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇰🇷 🚨 YONSEI UNIVERSITY SAYS DEC 24 INTRUSION EXPOSED RESIDENT REGISTRATION AND BANK ACCOUNT NUMBERS  Yonsei University said on Dec 27, 2026 that an outsider used an unauthorized method to access its main website and Yonsei Portal from 10:51 a.m. to 1:06 p.m. on Dec 24, exposing personal information of some university members, according to Chosun Biz.  The university said the exposed information included resident registration numbers, bank account numbers, student and employee identification numbers, names, dates of birth, contact details, email addresses, addresses, basic academic and employment records, and military service information. The information varied by individual, and the full extent of the breach has not been disclosed.  Yonsei notified affected people by text message and email, and said individuals can check which of their details were exposed in a notice on the university website from 9 a.m. on Dec 28. It said it isolated servers and blocked the attacker's IP address and the route used to reach the personal information. It notified the Ministry of Education, the Personal Information Protection Commission and the Korea Internet and Security Agency, and asked the Seoul Metropolitan Police Agency's cybercrime unit to investigate. The incident is the university's second personal data breach in two months.  This is a confirmed update to the Dec 24 incident. An earlier Daily Dark Web post covered an unverified leak-site listing that named Yonsei University. The university's Dec 27 statement confirms that personal data was exposed, but it does not attribute the intrusion to that listing.  ⚠️ Analyst Note: The university has now confirmed the categories of exposed data, including resident registration numbers and bank account numbers, which the earlier leak-site claim did not establish. The number of people affected is still undisclosed. Attribution to any extortion group remains unverified.  Status: Confirmed  Source: Chosun Biz biz.chosun.com/en/en-society… #DDW #DarkWeb #CyberSecurity #SouthKorea #DataBreach",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137244578491068500#m",
+          "date": "Dec 27, 2026 · 5:49 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇬🇧 🚨 VODAFONE UK CONFIRMS UNAUTHORIZED ACCESS TO LIMITED CUSTOMER INFORMATION  Vodafone UK confirmed that an unauthorized third party accessed limited information about some customers, according to The Independent and ISPreview on Dec 27, 2026.  A Vodafone spokesperson said that on Dec 22 the company identified unauthorized access to limited parts of its digital environment and immediately took the affected systems offline. The spokesperson said affected customers were notified directly about the incident, the information that may have been accessed, the response and steps they can take to protect themselves. Vodafone said it has detected no further suspicious activity since the incident, has notified UK authorities and regulators, and that communication services were not affected.  The Independent reported that fewer than 25,000 customers were affected and that the amount of information accessed about each person varies. ISPreview reported that customer notification emails referred to email addresses, personal contact details and, in some cases, financial data including bank account numbers, sort codes and partial payment card details.  ⚠️ Analyst Note: The unauthorized access and the access to limited customer information are confirmed by Vodafone's spokesperson. The customer count and the financial-data categories come from reporting on the incident and on customer emails, not from a detailed public notice by Vodafone. Affected customers should use the guidance in Vodafone's own email and be wary of follow-up messages.  Status: Confirmed  Source: The Independent independent.co.uk/tech/vodaf… ISPreview ispreview.co.uk/index.php/20… #DDW #DarkWeb #CyberSecurity #UK #DataBreach",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137239248780620271#m",
+          "date": "Dec 27, 2026 · 5:28 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇦🇺 🚨 ELECTROLUX SAYS ABOUT 18,000 AUSTRALIAN ONLINE CUSTOMERS MAY HAVE HAD CARD DETAILS STOLEN  Electrolux said a malicious script on five of its Australian retail websites redirected customers to an unauthorized form that let a third party collect information at checkout, according to The Guardian.  The company said the script had been embedded on the websites since Sept 1, and that it appeared to have been placed there without authorization using access held by one of its third-party suppliers. Electrolux said the hackers may have accessed names, email addresses, postal addresses, phone numbers and credit card details, and that about 18,000 customers may have been affected.  In a later update, a spokesperson said all websites had been remediated and were operating normally, including checkout and payment services. The company said its investigation found no evidence that core systems or databases were compromised, and that it will contact affected consumers once it has further clarity on contact details. It encouraged anyone who sees suspicious transactions to contact their card issuer.  ⚠️ Analyst Note: This is Electrolux's own account of the incident, including the customer estimate and the supplier access path. It goes beyond the earlier researcher reports that a checkout skimmer was running on the five stores. The company has not published a final count of people whose card details were taken.  Status: Confirmed  Source: The Guardian theguardian.com/australia-ne… #DDW #DarkWeb #CyberSecurity #Australia #CardSkimming",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137233671039983713#m",
+          "date": "Dec 27, 2026 · 5:06 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇩🇪 🚨 SERRALA CONFIRMS UNAUTHORIZED ACCESS TO CERTAIN ALEVATE BILL PAY PAGES  Serrala said in a public statement dated Dec 25, 2026, from Norderstedt, Germany, that it recently detected unauthorized access to certain Alevate Bill Pay pages.  The company said no other Serrala products are affected. It said it promptly disabled access to the payment links and added further safeguards to reduce the risk of similar incidents, and that it is contacting the relevant clients directly.  The statement does not say what information may have been accessed, how many clients or payers were affected, or when the unauthorized access began.  ⚠️ Analyst Note: This is an official company confirmation, limited to certain Alevate Bill Pay pages. Because payment links were disabled, anyone who receives a bill-payment request connected to those pages should verify it through a known channel before entering payment details. The scope of any data exposure has not been disclosed by Serrala.  Status: Confirmed  Source: serrala.com/news/breach-noti… #DDW #DarkWeb #CyberSecurity #Germany #Payments",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137228399609348164#m",
+          "date": "Dec 27, 2026 · 4:45 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "The Damage So Far: • A$180M+ Lost: Estimated sales lost in the first week alone (~$30M/day ongoing). • 50% Cut in Deliveries: Pork, dairy, and poultry producers are dealing with cancelled orders and delayed payments. • No Quick Fix: Online shopping isn't expected to fully return until well into January.  Another stark reminder of how quickly a major retail breach ripples from the dark web directly into the real world and straight onto grocery store shelves.  #Cybersecurity #DarkWeb #Ransomware #SupplyChain",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137223158952350038#m",
+          "date": "Dec 27, 2026 · 4:24 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇹🇬 🚨 BOAD CONFIRMS RANSOMWARE INCIDENT AND UNAUTHORIZED DATA DISCLOSURE  The West African Development Bank (Banque Ouest Africaine de Développement, BOAD) confirmed in an official communiqué dated Dec 26, 2026, in Lomé, that it identified a ransomware cybersecurity incident, accompanied by an unauthorized disclosure of data observed on external sources.  BOAD said its IT teams put precautionary measures in place as soon as the anomaly was detected and placed critical systems under reinforced monitoring to keep essential activities running. It said in-depth investigations are underway with expert support to determine the origin and exact scope of the incident, and that the required steps with competent authorities have been started.  The bank asked partners and the public to rely only on information from official sources and to be careful with unusual requests. It said it will communicate verified information as the investigations allow. The communiqué does not name a ransomware group or describe what data was disclosed.  ⚠️ Analyst Note: This is BOAD's own confirmation of a ransomware incident and of data disclosure seen outside the bank. The scope, the type of data and any attribution remain undisclosed. A leak-site listing naming BOAD circulated earlier, but the bank has not linked this incident to any named group.  Status: Confirmed  Source: boad.org/fr/notre-actualite/… #DDW #DarkWeb #CyberSecurity #Ransomware #WestAfrica",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137213242212590010#m",
+          "date": "Dec 27, 2026 · 3:45 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🇵🇱 🚨 POLAND: ACTOR CLAIMS THEFT OF 407,000 PROFIMO LOAN CUSTOMERS' PESEL AND ID DATA  A forum user operating as \"Sophia\" has posted a sale listing for what it claims is the customer database of Profimo, a Polish online loan brand operated by Prometeusz Finanse.  The actor claims about 407,000 customers are affected, in a 1.6 GB CSV export and a 2 GB SQL dump. According to the listing, the data includes full names, email addresses, PESEL national ID numbers, identity card numbers, phone numbers, home addresses, bank account numbers, and loan application, employment and income details. The actor released a free sample of around 4,000 records and says the rest is for sale.  The actor says the breach happened on December 27, but also points to a database backup dated March 2026, so the age of the data is unclear.  The claim has not been independently verified, and Profimo has not commented.  ⚠️ Analyst Note: PESEL numbers combined with ID card numbers, bank accounts and income details are enough to apply for loans in someone else's name. If genuine, affected customers should consider reserving their PESEL in Poland's official register to block new credit.  #DDW #DarkWeb #DataBreach #Poland #Fintech #CyberSecurity",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137206900735246730#m",
+          "date": "Dec 27, 2026 · 3:20 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🌐 24H CYBER BRIEFING — DEC 27, 2026  🇯🇵 Zurich Life Japan confirms up to 1.5M records leaked after unauthorized access to customer and agent portals (Confirmed) 🇨🇦 Rogers reports cyber incident that may have exposed contact and account data of some internet & TV customers (Confirmed) 🇺🇸 University of Arizona suspends NetID sign-in systems after Dec 24 cybersecurity incident (Confirmed) 🇰🇷 Seoul National University Hospital: patient numbers and masked card data leaked via hacked payment vendor (Confirmed) 🇭🇰 Team13 extortion group lists ORIX Asia Capital, claims 1.3 TB of data (Unverified Claim) 🇺🇸 WhiteArmor extortion group lists chemicals giant LyondellBasell on its leak site (Unverified Claim)  #Cybersecurity #DarkWeb #ThreatIntel #DDW",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137191989909065826#m",
+          "date": "Dec 27, 2026 · 2:20 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "The biggest mistake in the creation of TCP",
+          "username": "DailyDarkWeb",
+          "link": "https://twitter.com/DailyDarkWeb/status/2137092109551411579#m",
+          "date": "Dec 27, 2026 · 7:43 AM UTC",
+          "platform": "x"
+        }
+      ]
+    },
+    {
+      "target": "FalconFeedsio",
+      "type": "account",
+      "group": "threat_intel",
+      "tweet_count": 19,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:42:26.297795",
+      "platform": "x",
+      "top_users": [
+        [
+          "@FalconFeedsio",
+          19
+        ]
+      ],
+      "hashtags": [],
+      "sample_texts": [
+        "🚨 Ransomware Alert 🚨  We started monitoring a new ransomware group named \"WASP\". They have listed 16",
+        "🚨 DDoS Alert: 🇫🇷  Dark Storm Team claims to have targeted the website of aeroport-moulins.fr ."
+      ],
+      "sample_tweets": [
+        {
+          "text": "🚨 Ransomware Alert 🚨  We started monitoring a new ransomware group named \"WASP\". They have listed 16 new victims on their dark web portal  . Craig Hospital 🇺🇸 . Armac Locação, Logística e Serviços S.A. 🇧🇷 ⁠. Mercer County Sheriff's Office 🇺🇸 . Ville de Lausanne 🇨🇭 . Circle Health Group 🇬🇧 . Montgomery County 🇺🇸 . Planned Parenthood Great Northwest, Hawai'i, Alaska, Indiana, Kentucky 🇺🇸 . XEFI 🇫🇷 . Workers Compensation Board of Manitoba 🇨🇦 . Tennessee Aquarium 🇺🇸 . Washoe County 🇺🇸 . Il Sole 24 Ore 🇮🇹 . City of Waterloo 🇨🇦 . Franklin County Municipal Court Clerk 🇺🇸 . Care New England 🇺🇸 . Spectrum Insurance Group 🇺🇸",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137310045516026114#m",
+          "date": "Dec 27, 2026 · 10:09 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🚨 DDoS Alert: 🇫🇷  Dark Storm Team claims to have targeted the website of aeroport-moulins.fr .",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137298221039067527#m",
+          "date": "Dec 27, 2026 · 9:22 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🚨 DDoS alert : 🇫🇷  Dark Storm Team claims to have targeted multiple websites in France.  * Toulon Hyères Airport * Limoges Aéroport * Aéroport de Rochefort - Edeis Aéroport Angers - aeroport-albertpicardie.com - Université d'Artois - ⁠Avignon University",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137284244338884622#m",
+          "date": "Dec 27, 2026 · 8:27 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🚨 DDos Alert  : 🇮🇹  Dark Storm Team claims to have targeted multiple websites in Italy.  * Comune di Prato * Aeroporto Nicelli.",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137284177523614080#m",
+          "date": "Dec 27, 2026 · 8:27 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "📢 Ransomware Alert: 🇺🇸  All Kids Dental Group of Menifee (allkidsdentalgroup.com), a United States-based dental healthcare provider, has reportedly fallen victim to BravoX ransomware.  NB: The group intends to publish it within 3-4 days.  🔍 Key Details: 🛡️ Threat Actor: BravoX ⚠️ Data Compromised: 31.3 GB 📅 Reported on: 27/12/26",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137269872124211406#m",
+          "date": "Dec 27, 2026 · 7:30 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🚨 DDoS alert : 🇫🇷  Dark Storm Team claims to have targeted multiple websites in France.  * cahors.aeroport.fr * Auxerre Airport.",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137269697611726990#m",
+          "date": "Dec 27, 2026 · 7:29 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🚨 DDoS alert : 🇫🇷  Dark Storm Team claims to have targeted multiple websites in France.  * Roannais Agglomeration * saint-nazaire montoir airport * La Roche-sur-Yon - Le Puy-Loudes Airport - Amiens-Glisy Airport - dieppe.aeroport.fr - ⁠aerodrome-blois.fr - ⁠Saint-Yan Airport - ⁠Chalon-Champforgeuil Airport",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137255075529773439#m",
+          "date": "Dec 27, 2026 · 6:31 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🚨DDoS Alert 🇫🇷  Dark Storm Team claims to have targeted multiple websites in France.  * EDEIS Aéroport Nîmes * Vosges Aéroport * Joint Public Syndicate of the Castres–Mazamet Regional Airport * Group Banque Richelieu * Banque Kolb * Banque Hottinguer * Dupuy Bank, de Parseval * Banque Marze * Maritime Credit * Aéroport CHÂTEAUROUX CENTRE * Montluçon-Guéret aerodrome * Saint-Brieuc Armor Airport * Aéroport de Quimper * Aéroport Rodez Aveyron.",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137246890513375395#m",
+          "date": "Dec 27, 2026 · 5:59 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "📢 Ransomware Alert: 🇬🇧  The Bedford Swan Hotel & Thermal Spa. (bedfordswanhotel.co.uk), a United Kingdom-based hospitality business, has reportedly fallen victim to RHYSIDA ransomware.  NB: The group intends to publish the data within 6-7 days.  🔍 Key Details: 🛡️ Threat Actor: RHYSIDA 📅 Reported on: 27/12/26",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137225328863174704#m",
+          "date": "Dec 27, 2026 · 4:33 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "📢 Ransomware Alert: 🇳🇬  Deep Blue Energy Services Limited (dbesl.com), a Nigeria-based oil and gas engineering services company, has reportedly fallen victim to EMPERADOR ransomware.   NB: The group intends to publish the data within 13-14 days.  🔍 Key Details: 🛡️ Threat Actor: EMPERADOR ⚠️ Data Compromised: 209 MB 📅 Reported on: 27/12/26",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137205920740577758#m",
+          "date": "Dec 27, 2026 · 3:16 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "📢 Ransomware Alert: 🇺🇸  Aeonsemi (aeonsemi.com), a US-based Semiconductors company, has reportedly fallen victim to an M3RX ransomware.  🔍 Key Details: 🛡️ Threat Actor: M3RX    ⚠️ Data Compromised: 738 GB                                           📅 Reported on: 17/12/2026",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137187907635224934#m",
+          "date": "Dec 27, 2026 · 2:04 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🚨 DDoS Alert:🇮🇹  BD Anonymous Team claims to have targeted the website of EUROPE DIRECT Modena (europedirect.comune.modena.i…).",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137184027987853672#m",
+          "date": "Dec 27, 2026 · 1:49 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "📢 Ransomware Alert: 🚨  Mimori ransomware group has added 8 new victims to their dark web portal:  - Tiger Analytics 🇺🇸 - Focus Partners 🇺🇸 - Blank Rome LLP 🇺🇸 - Gordon Rees Scully Mansukhani, LLP 🇺🇸 - Williams Mullen 🇺🇸 - Best Best & Krieger LLP 🇺🇸 - Apex Group 🇬🇧 - Steptoe & Johnson PLLC 🇺🇸",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137183651112898575#m",
+          "date": "Dec 27, 2026 · 1:47 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "📢 Ransomware Alert: 🚨  Qilin ransomware group has added 2 new victims to their dark web portal  . Premier Precast🇺🇸 . Groupe Onefield Belgium🇧🇪",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137172088415027533#m",
+          "date": "Dec 27, 2026 · 1:01 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "📢 Ransomware Alert: 🇺🇸  Carlisle Local School District (carlisleindians.org), a USA- based Education organization, has reportedly fallen victim to RHYSIDA ransomware.  NB: The group intends to publish the data within 6–7 days.  🔍 Key Details: 🛡️ Threat Actor: RHYSIDA 📅 Reported on: 27/12/26",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137167154206351730#m",
+          "date": "Dec 27, 2026 · 12:42 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🚨 Alert: New Hacktivist Alliance🚨  BITROT and NULLX TEAM have officially announced a new alliance..",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137165581451440273#m",
+          "date": "Dec 27, 2026 · 12:35 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "📢 Ransomware Alert: 🇺🇸  Aliri Bioanalysis (aliribio.com), a US- based biotechnology organization, has reportedly fallen victim to everstake ransomware.  🔍 Key Details: 🛡️ Threat Actor: everstake ⚠️ Data Compromised: 2.05 ТВ 📅 Reported on: 27/12/2026",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137160458809573832#m",
+          "date": "Dec 27, 2026 · 12:15 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "📢 Ransomware Alert: 🇺🇸  St. Cecelia Interparochial Catholic School (st-cecelia.org), a US based education Institute, has reportedly fallen victim to RHYSIDA ransomware.  NB: The group intends to publish the data within 6–7 days.  🔍 Key Details: 🛡️ Threat Actor: RHYSIDA 📅 Reported on: 27/12/26",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137160196745253034#m",
+          "date": "Dec 27, 2026 · 12:14 PM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "🚨 DDoS alert: 🇮🇹  NoName claims to have targeted multiple websites in Italy:  * Municipality of Arzignano * Municipality of Cavallino-Treporti * FEDERTRASPORTO * Provincia di Treviso       * ALIS",
+          "username": "FalconFeedsio",
+          "link": "https://twitter.com/FalconFeedsio/status/2137103440761557052#m",
+          "date": "Dec 27, 2026 · 8:29 AM UTC",
+          "platform": "x"
+        }
+      ]
+    },
+    {
+      "target": "H4ckManac",
+      "type": "account",
+      "group": "threat_intel",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:42:57.040569",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "GossiTheDog",
+      "type": "account",
+      "group": "security_researchers",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:43:24.334693",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "vxunderground",
+      "type": "account",
+      "group": "security_researchers",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:43:38.145509",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "MalwareTechBlog",
+      "type": "account",
+      "group": "security_researchers",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:43:50.691703",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "taviso",
+      "type": "account",
+      "group": "security_researchers",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:44:18.662069",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "SwiftOnSecurity",
+      "type": "account",
+      "group": "security_researchers",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:44:46.377184",
+      "platform": "x",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "boannews",
+      "type": "account",
+      "group": "custom_accounts",
+      "tweet_count": 4,
+      "thread_count": 0,
+      "method": "playwright",
+      "instance_used": "https://xcopy.uk",
+      "crawled_at": "2026-12-27T22:44:58.907939",
+      "platform": "x",
+      "top_users": [
+        [
+          "@boannews",
+          4
+        ]
+      ],
+      "hashtags": [],
+      "sample_texts": [
+        "호주 기업·기관 잇단 해킹... 정부 “공개된 공격 거의 모두 해외 범죄 조직 소행” v.daum.net/v/202612270932094…  \"알려진 사이버 공격은 거의 모두 해외",
+        "北 연계 해커, 사회공학 공격에 AI 활용... 4억달러 넘는 가상화폐 탈취했다 v.daum.net/v/202612261646202…  피해자의 심리적 특성을 분석하는 도구까지 개"
+      ],
+      "sample_tweets": [
+        {
+          "text": "호주 기업·기관 잇단 해킹... 정부 “공개된 공격 거의 모두 해외 범죄 조직 소행” v.daum.net/v/202612270932094…  \"알려진 사이버 공격은 거의 모두 해외 여러 곳에 근거지를 두고 자금과 역량을 갖춘 사이버 범죄자 소행으로 판단한다.\"",
+          "username": "boannews",
+          "link": "https://twitter.com/boannews/status/2137043297369485713#m",
+          "date": "Dec 27, 2026 · 4:30 AM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "北 연계 해커, 사회공학 공격에 AI 활용... 4억달러 넘는 가상화폐 탈취했다 v.daum.net/v/202612261646202…  피해자의 심리적 특성을 분석하는 도구까지 개발했다는 점이다. 해커들이 무작위로 공격 대상을 선택하는 대신, 인간관계와 행동 특성을 분석해 성공 가능성이 높은 범행을 설계했음을 보여준다.",
+          "username": "boannews",
+          "link": "https://twitter.com/boannews/status/2136986033933922393#m",
+          "date": "Dec 27, 2026 · 12:42 AM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "美 국방부, ‘AI 사이버전’ 대비 본격화... 실시간 위협 탐지·대응 추진 v.daum.net/v/202612261304100…  미국이 보유한 최첨단 AI 기술의 우위를 유지하는 한편, 적대 세력이 자체 AI 모델을 실전에 투입해 미국 본토와 합동군을 공격하는 상황을 막겠다는 것이다.",
+          "username": "boannews",
+          "link": "https://twitter.com/boannews/status/2136675473036042746#m",
+          "date": "Dec 26, 2026 · 4:08 AM UTC",
+          "platform": "x"
+        },
+        {
+          "text": "중원대학교, 외부 해킹으로 개인정보 유출 추정... 긴급 보안조치 착수 v.daum.net/v/202612260931200…",
+          "username": "boannews",
+          "link": "https://twitter.com/boannews/status/2136624080954773560#m",
+          "date": "Dec 26, 2026 · 12:44 AM UTC",
+          "platform": "x"
+        }
+      ]
+    },
+    {
+      "target": "codabar",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 2,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:00.115162+00:00",
+      "platform": "mastodon",
+      "top_users": [
+        [
+          "codabar",
+          2
+        ]
+      ],
+      "hashtags": [],
+      "sample_texts": [
+        "2026-12-27_07-06-26 # ddosia # noname057 NoName057(16) targeted websites in Italy, focusing on publi",
+        "2026-12-26_07-06-08 # ddosia # noname057 The attacks attributed to noname057(16) primarily targeted "
+      ],
+      "sample_tweets": [
+        {
+          "text": "2026-12-27_07-06-26 # ddosia # noname057 NoName057(16) targeted websites in Italy, focusing on public administration, tax justice, transportation and logistics. The targets included municipal and provincial portals in Arzignano, Cavallino-Treporti and Treviso, as well as the tax justice portal and the transport organizations Federtrasporto and ALIS. check on: https:// 42de.it",
+          "username": "codabar",
+          "link": "https://infosec.exchange/@codabar/117856789096299617",
+          "date": "2026-12-27T06:11:24.405Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "2026-12-26_07-06-08 # ddosia # noname057 The attacks attributed to noname057(16) primarily targeted websites in Italy. Key sectors affected include government services, transportation, and logistics. Notable sites include the Italian Customs and Monopolies Agency, various Autostrade (highway) services, and local businesses, indicating a focus on critical infrastructure and public services within the country. check on: https:// 42de.it",
+          "username": "codabar",
+          "link": "https://infosec.exchange/@codabar/117851125946430863",
+          "date": "2026-12-26T06:11:11.595Z",
+          "platform": "mastodon"
+        }
+      ]
+    },
+    {
+      "target": "briankrebs",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:01.476512+00:00",
+      "platform": "mastodon",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "GossiTheDog",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 6,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "cyberplace.social",
+      "crawled_at": "2026-12-27T22:45:03.714523+00:00",
+      "platform": "mastodon",
+      "top_users": [
+        [
+          "GossiTheDog",
+          6
+        ]
+      ],
+      "hashtags": [],
+      "sample_texts": [
+        "It’s time.",
+        "I just rewatched the Amiga demo Jesus on Es and I’m pretty sure it altered my brain chemistry as a c"
+      ],
+      "sample_tweets": [
+        {
+          "text": "It’s time.",
+          "username": "GossiTheDog",
+          "link": "https://cyberplace.social/@GossiTheDog/117860217199297553",
+          "date": "2026-12-27T20:43:13.103Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "I just rewatched the Amiga demo Jesus on Es and I’m pretty sure it altered my brain chemistry as a child.",
+          "username": "GossiTheDog",
+          "link": "https://cyberplace.social/@GossiTheDog/117860040359456534",
+          "date": "2026-12-27T19:58:14.741Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Name the game",
+          "username": "GossiTheDog",
+          "link": "https://cyberplace.social/@GossiTheDog/117859338285126479",
+          "date": "2026-12-27T16:59:41.937Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Beat SWIV after 35 years, beat the military industrial complex. That was more challenging than Elden Ring 🤣",
+          "username": "GossiTheDog",
+          "link": "https://cyberplace.social/@GossiTheDog/117858530858580770",
+          "date": "2026-12-27T13:34:21.586Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "The Avengers Doomsday post-credits scene reenacted HT @ cw",
+          "username": "GossiTheDog",
+          "link": "https://cyberplace.social/@GossiTheDog/117853915522252006",
+          "date": "2026-12-26T18:00:37.143Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "The post-credits scene in Avengers Doomsday is astonishingly bad, lols. Looked like they set an 11-year-old loose on Blender for a day.",
+          "username": "GossiTheDog",
+          "link": "https://cyberplace.social/@GossiTheDog/117853225066061051",
+          "date": "2026-12-26T15:05:01.618Z",
+          "platform": "mastodon"
+        }
+      ]
+    },
+    {
+      "target": "vxunderground",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:04.879377+00:00",
+      "platform": "mastodon",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "troyhunt",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 1,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:06.219808+00:00",
+      "platform": "mastodon",
+      "top_users": [
+        [
+          "troyhunt",
+          1
+        ]
+      ],
+      "hashtags": [],
+      "sample_texts": [
+        "Weekly update 536:live form the Norwegian mountains with Scott Helme: https://www. youtube.com/live/"
+      ],
+      "sample_tweets": [
+        {
+          "text": "Weekly update 536:live form the Norwegian mountains with Scott Helme: https://www. youtube.com/live/vActEeNgyXo?i s=Mv7zhwbP0tlqjgKo",
+          "username": "troyhunt",
+          "link": "https://infosec.exchange/@troyhunt/117853419324925143",
+          "date": "2026-12-26T15:54:25.773Z",
+          "platform": "mastodon"
+        }
+      ]
+    },
+    {
+      "target": "cyb3rops",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:07.479001+00:00",
+      "platform": "mastodon",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "TheDFIRReport",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 2,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:08.705780+00:00",
+      "platform": "mastodon",
+      "top_users": [
+        [
+          "TheDFIRReport",
+          2
+        ]
+      ],
+      "hashtags": [
+        "38413",
+        "39",
+        "39"
+      ],
+      "sample_texts": [
+        "&quot;The HTA file when executed downloads a file named &quot;textboxNameNamespace.jpg&quot;, which ",
+        "🧪 Holiday lab feature: A Contagious Interview, Private Case #38413 A routine &#39;hiring assessment&"
+      ],
+      "sample_tweets": [
+        {
+          "text": "&quot;The HTA file when executed downloads a file named &quot;textboxNameNamespace.jpg&quot;, which is actually an IcedID DLL file responsible for the first stage.&quot; Read the full report: https:// thedfirreport.com/2021/07/19/i cedid-and-cobalt-strike-vs-antivirus # DFIR # ThreatIntel",
+          "username": "TheDFIRReport",
+          "link": "https://infosec.exchange/@TheDFIRReport/117860534176078274",
+          "date": "2026-12-27T22:03:49.788Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🧪 Holiday lab feature: A Contagious Interview, Private Case #38413 A routine &#39;hiring assessment&#39; turns into an endpoint compromise when a developer is social-engineered into cloning a malicious GitHub repo. Trace it through obfuscated Node.js, Python payloads, C2, persistence, and exfiltration. 🎁 25% off this case, every case, and subscriptions with code 25OFF through Jan 3 👉 https:// dfirlabs.thedfirreport.com/sub scription-plans",
+          "username": "TheDFIRReport",
+          "link": "https://infosec.exchange/@TheDFIRReport/117853220120571342",
+          "date": "2026-12-26T15:03:46.156Z",
+          "platform": "mastodon"
+        }
+      ]
+    },
+    {
+      "target": "ShadowServer",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:09.957762+00:00",
+      "platform": "mastodon",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "SwiftOnSecurity",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:11.534484+00:00",
+      "platform": "mastodon",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "falconfeedsio",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "mastodon.social",
+      "crawled_at": "2026-12-27T22:45:13.819950+00:00",
+      "platform": "mastodon",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "DarkWebInformer",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:15.105925+00:00",
+      "platform": "mastodon",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "vuldb",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 8,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:16.335823+00:00",
+      "platform": "mastodon",
+      "top_users": [
+        [
+          "vuldb",
+          8
+        ]
+      ],
+      "hashtags": [],
+      "sample_texts": [
+        "📡 Updated threat actors: Amadey (+1), Nanocore RAT (+1), Loki (Mythic) (+1), DCRat (+1), Havoc (+2),",
+        "📜 You want to use your own vulnerability description? Become an enterprise customer and use our temp"
+      ],
+      "sample_tweets": [
+        {
+          "text": "📡 Updated threat actors: Amadey (+1), Nanocore RAT (+1), Loki (Mythic) (+1), DCRat (+1), Havoc (+2), Gafgyt (+1) and AdaptixC2 (+1). https:// vuldb.com/actor # apt # cti # ioc",
+          "username": "vuldb",
+          "link": "https://infosec.exchange/@vuldb/117856522067247933",
+          "date": "2026-12-27T05:03:29.867Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "📜 You want to use your own vulnerability description? Become an enterprise customer and use our templating. https:// vuldb.com/kb/templates # vuldb # reporting # templates",
+          "username": "vuldb",
+          "link": "https://infosec.exchange/@vuldb/117852189918675497",
+          "date": "2026-12-26T10:41:46.525Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "⚠️ We have just added an important vulnerability affecting D-Link DCS-6501LH (CVE-2026-160176) https:// vuldb.com/vuln/465490",
+          "username": "vuldb",
+          "link": "https://infosec.exchange/@vuldb/117851895623628212",
+          "date": "2026-12-26T09:26:55.937Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "📡 We have improved indicators: DCRat (+2), Tsundere (+1), PureRAT (+4), Coinminer (+2), Sliver (+2), Quasar RAT (+3) and OtterCandy (+1). https:// vuldb.com/actor # apt # cti # ioc",
+          "username": "vuldb",
+          "link": "https://infosec.exchange/@vuldb/117850871805622977",
+          "date": "2026-12-26T05:06:33.715Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "⚠️ A new vulnerability with increased severity was disclosed for Solace PubSub+ (CVE-2026-146900) https:// vuldb.com/vuln/465407",
+          "username": "vuldb",
+          "link": "https://infosec.exchange/@vuldb/117850412701881248",
+          "date": "2026-12-26T03:09:48.345Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "⚠️ We have just added an important vulnerability affecting RSA Authentication Manager (CVE-2026-103052) https:// vuldb.com/vuln/465350",
+          "username": "vuldb",
+          "link": "https://infosec.exchange/@vuldb/117849940134055750",
+          "date": "2026-12-26T01:09:37.532Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "⚠️ A new vulnerability with increased severity was disclosed for InfoScale License Management Service (CVE-2026-112890) https:// vuldb.com/vuln/465347",
+          "username": "vuldb",
+          "link": "https://infosec.exchange/@vuldb/117849887317883675",
+          "date": "2026-12-26T00:56:11.622Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "⚠️ The severity is increased for this new vulnerability affecting MIT Krb5 (CVE-2026-144715) https:// vuldb.com/vuln/465339",
+          "username": "vuldb",
+          "link": "https://infosec.exchange/@vuldb/117849410421650447",
+          "date": "2026-12-25T22:54:54.762Z",
+          "platform": "mastodon"
+        }
+      ]
+    },
+    {
+      "target": "TheHackerWire",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 20,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "mastodon.social",
+      "crawled_at": "2026-12-27T22:45:17.693564+00:00",
+      "platform": "mastodon",
+      "top_users": [
+        [
+          "TheHackerWire",
+          20
+        ]
+      ],
+      "hashtags": [
+        "39"
+      ],
+      "sample_texts": [
+        "🔴 CVE-2026-160308 - Critical (9.9) A vulnerability has been found in Easypanel up to 2.32.0. This vu",
+        "🔴 CVE-2026-160317 - Critical (10) A vulnerability was detected in Tektronix Series DPO up to 2.24.4/"
+      ],
+      "sample_tweets": [
+        {
+          "text": "🔴 CVE-2026-160308 - Critical (9.9) A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the function projects.getDockerContainers of the component tRPC Endpoint. Such manipulation leads to missing authorization. The attack may be performed from remot... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160308/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117860639352334673",
+          "date": "2026-12-27T22:30:34.651Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160317 - Critical (10) A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the att... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160317/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117860638601862140",
+          "date": "2026-12-27T22:30:23.203Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160307 - Critical (9.9) A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file /ws/containerShell of the component Container Shell. This manipulation causes missing authorization. The attack is possible to be carried out remotely. The e... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160307/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117860404127778814",
+          "date": "2026-12-27T21:30:45.409Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160310 - Critical (9.9) A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function of the file /api/upload-code of the component Source Code Upload API Endpoint. Executing a manipulation of the argument serviceName can lead to path traversa... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160310/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117860403390970026",
+          "date": "2026-12-27T21:30:34.176Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160309 - Critical (9.9) A vulnerability was found in Easypanel up to 2.32.0. This issue affects some unknown processing of the file /ws/serviceLogs of the component serviceLogs WebSocket Endpoint. Performing a manipulation of the argument composeInternalService results i... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160309/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117860402758250122",
+          "date": "2026-12-27T21:30:24.519Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160242 - Critical (9.6) A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within ... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160242/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117859871877888986",
+          "date": "2026-12-27T19:15:23.932Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160196 - Critical (9.6) A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts the function terminalMuxHandler of the file backend/internal/httpd/terminal_mux.go of the component Terminal Mux WebSocket. Performing a manipulation result... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160196/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117859578062761989",
+          "date": "2026-12-27T18:00:40.774Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160180 - Critical (10) A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit ha... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160180/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117859048448239238",
+          "date": "2026-12-27T15:45:59.381Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160551 - Critical (9.8) SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authentication because execution continues after redirecting. Attackers can send requests ... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160551/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117859047632331627",
+          "date": "2026-12-27T15:45:46.938Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160185 - Critical (9.9) A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown functionality of the file /bin/v-change-web-domain-ftp-path. This manipulation of the argument ftp_path causes os command injection. It is possible to ... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160185/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117859046928250256",
+          "date": "2026-12-27T15:45:36.192Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160555 - Critical (9.8) brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows unauthenticated attackers to execute commands via /api/addport. Attackers can inject shell metacharacters into the username or password parame... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160555/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117858810241208717",
+          "date": "2026-12-27T14:45:24.632Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160176 - Critical (10) A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The exploi... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160176/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117858515670934985",
+          "date": "2026-12-27T13:30:29.850Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160415 - Critical (9.8) Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods ... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160415/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117855153357507638",
+          "date": "2026-12-26T23:15:25.029Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160222 - Critical (9.8) Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-date from or to query parameters. Attackers can send crafted values to the HTTP export data ... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160222/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117853503503370737",
+          "date": "2026-12-26T16:15:50.293Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160227 - Critical (9.8) PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of application/controllers/user.php. Unauthenticated attackers knowing an account email can bru... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160227/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117853502857447209",
+          "date": "2026-12-26T16:15:40.398Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160235 - Critical (9.8) Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. Unauthenticated attackers can call protected /ycode/api/* routes on direct-connectio... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160235/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117853502162967448",
+          "date": "2026-12-26T16:15:29.788Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160191 - Critical (9.8) Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02. 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160191/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117852974286254379",
+          "date": "2026-12-26T14:01:15.031Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160205 - Critical (9.8) dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio de... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160205/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117852973627702869",
+          "date": "2026-12-26T14:01:04.996Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-160131 - Critical (9.8) @smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. Attackers who influence the... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160131/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117850850283929975",
+          "date": "2026-12-26T05:01:05.347Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "🔴 CVE-2026-103052 - Critical (9.8) In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution chain in the CT-KIP web service, a related issue to CVE-2026-90436. (CT-KIP is RSA&#39;s protocol for provisioning SecurID token material to end-user client... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-103052/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack",
+          "username": "TheHackerWire",
+          "link": "https://mastodon.social/@thehackerwire/117850317798680145",
+          "date": "2026-12-26T02:45:40.262Z",
+          "platform": "mastodon"
+        }
+      ]
+    },
+    {
+      "target": "eyalestrin",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 8,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "mastodon.social",
+      "crawled_at": "2026-12-27T22:45:19.074981+00:00",
+      "platform": "mastodon",
+      "top_users": [
+        [
+          "eyalestrin",
+          8
+        ]
+      ],
+      "hashtags": [],
+      "sample_texts": [
+        "Four AI Trading Agents Lose About One-Third of $1,000 in Wall Street Journal Test # AI https://www. ",
+        "Debian anacron backdoor advisory and research updates http:// dlvr.it/TWrpnT # patchmanagement"
+      ],
+      "sample_tweets": [
+        {
+          "text": "Four AI Trading Agents Lose About One-Third of $1,000 in Wall Street Journal Test # AI https://www. channel8.com/english/news/6e5b 5b9e-fcf6-4965-bac1-b8019ebaab4a",
+          "username": "eyalestrin",
+          "link": "https://mastodon.social/@eyalestrin/117856561390854132",
+          "date": "2026-12-27T05:13:29.906Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Debian anacron backdoor advisory and research updates http:// dlvr.it/TWrpnT # patchmanagement",
+          "username": "eyalestrin",
+          "link": "https://mastodon.social/@eyalestrin/117854571136728847",
+          "date": "2026-12-26T20:47:21.027Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track http:// dlvr.it/TWrXtQ # patchmanagement",
+          "username": "eyalestrin",
+          "link": "https://mastodon.social/@eyalestrin/117851462790412610",
+          "date": "2026-12-26T07:36:51.431Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version http:// dlvr.it/TWrXtN # patchmanagement",
+          "username": "eyalestrin",
+          "link": "https://mastodon.social/@eyalestrin/117851462764307218",
+          "date": "2026-12-26T07:36:51.027Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Making Sense of Anthropic’s Crypto Dump http:// dlvr.it/TWrXsZ # machinelearning # ai",
+          "username": "eyalestrin",
+          "link": "https://mastodon.social/@eyalestrin/117851457015448689",
+          "date": "2026-12-26T07:35:23.317Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Study finds that AI chatbots abandon safe medical advice when patients push back http:// dlvr.it/TWrXsV # machinelearning # ai",
+          "username": "eyalestrin",
+          "link": "https://mastodon.social/@eyalestrin/117851456974085151",
+          "date": "2026-12-26T07:35:22.678Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Capabilities of Gemini 4 in Medicine http:// dlvr.it/TWrXs9 # machinelearning # ai",
+          "username": "eyalestrin",
+          "link": "https://mastodon.social/@eyalestrin/117851456891810478",
+          "date": "2026-12-26T07:35:21.500Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "I’m Resigning From Google DeepMind. We Must Slow AI Development – Now # Google https:// portside.org/2026-12-20/sunday -science-im-resigning-google-deepmind-we-must-slow-ai-development-now",
+          "username": "eyalestrin",
+          "link": "https://mastodon.social/@eyalestrin/117851329806006971",
+          "date": "2026-12-26T07:03:02.263Z",
+          "platform": "mastodon"
+        }
+      ]
+    },
+    {
+      "target": "UK_Daniel_Card",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:20.482257+00:00",
+      "platform": "mastodon",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "elhackernet",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 20,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:21.678174+00:00",
+      "platform": "mastodon",
+      "top_users": [
+        [
+          "elhackernet",
+          20
+        ]
+      ],
+      "hashtags": [],
+      "sample_texts": [
+        "Googlebook OS planea llegar a los mini PC https:// blog.elhacker.net/2026/12/goog lebook-os-planea-l",
+        "App web abierta convierte PDF y EPUB en libros 3D navegables; Bookworm permite anotaciones, marcador"
+      ],
+      "sample_tweets": [
+        {
+          "text": "Googlebook OS planea llegar a los mini PC https:// blog.elhacker.net/2026/12/goog lebook-os-planea-llegar-los-mini-pc.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117860636428480410",
+          "date": "2026-12-27T22:29:50.033Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "App web abierta convierte PDF y EPUB en libros 3D navegables; Bookworm permite anotaciones, marcadores y sincro cifrada multidispositivo https:// blog.elhacker.net/2026/12/app- web-abierta-convierte-pdf-y-epub-en.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117860522353422587",
+          "date": "2026-12-27T22:00:49.385Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "CISA advierte sobre cuatro fallos explotados en Movable Type y Quantum CatDV https:// blog.elhacker.net/2026/12/cisa -advierte-sobre-cuatro-fallos.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117860400427512608",
+          "date": "2026-12-27T21:29:48.944Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "5G+ llega a España https:// blog.elhacker.net/2026/12/5g-l lega-espana.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117860400427082260",
+          "date": "2026-12-27T21:29:48.938Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "DiskMap: la app gratuita y de código abierto que analiza el SSD en segundos https:// blog.elhacker.net/2026/12/disk map-la-app-gratuita-y-de-codigo.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117860286486344997",
+          "date": "2026-12-27T21:00:50.339Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Se confirma que la NASA está buscando piezas de Blackbird SR-71 en museos https:// blog.elhacker.net/2026/12/se-c onfirma-que-la-nasa-esta-buscando.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117860164607574859",
+          "date": "2026-12-27T20:29:50.616Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Filtración de datos en Vodafone expone información bancaria de clientes en el Reino Unido https:// blog.elhacker.net/2026/12/filt racion-de-datos-en-vodafone-expone.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117859928633250837",
+          "date": "2026-12-27T19:29:49.936Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Yates de lujo sufren ciberataques, incluyendo CCTV hackeado para chantajes y riesgos en navegación y sistemas internos https:// blog.elhacker.net/2026/12/yate s-de-lujo-sufren-ciberataques.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117859814638487055",
+          "date": "2026-12-27T19:00:50.513Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "La empresa que pretendía fabricar la aeronave híbrida Airlander 10 entra en concurso de acreedores https:// blog.elhacker.net/2026/12/la-e mpresa-que-pretendia-fabricar-la.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117859806784694870",
+          "date": "2026-12-27T18:58:50.673Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "El buscador de Windows 11 ahora hace más https:// blog.elhacker.net/2026/12/el-b uscador-de-windows-11-ahora-hace-mas.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117859578729705090",
+          "date": "2026-12-27T18:00:50.830Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Homebrew de PS5 activa salida DisplayPort en USB-C frontal mediante payload nativo para adaptadores personalizados https:// blog.elhacker.net/2026/12/home brew-de-ps5-activa-salida.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117859570854403306",
+          "date": "2026-12-27T17:58:50.662Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Meta debería dejar de comercializar sus gafas en Países Bajos https:// blog.elhacker.net/2026/12/meta -deberia-dejar-de-comercializar-sus.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117859342750872322",
+          "date": "2026-12-27T17:00:50.079Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Modder convierte Xbox Series S en portátil de bolsillo para GTA VI con pantalla AMOLED 1080p y doble SSD NVMe https:// blog.elhacker.net/2026/12/modd er-convierte-xbox-series-s-en.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117859334928290787",
+          "date": "2026-12-27T16:58:50.718Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Microsoft usa IA para programar OneDrive y SharePoint https:// blog.elhacker.net/2026/12/micr osoft-usa-ia-para-programar.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117859099003867716",
+          "date": "2026-12-27T15:58:50.796Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Movistar España lanza oferta para clientes de DIGI por 45 euros https:// blog.elhacker.net/2026/12/movi star-lanza-oferta-para-clientes-de.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117858984968152867",
+          "date": "2026-12-27T15:29:50.753Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "WhatsApp notificará llamadas y mensajes perdidos por email https:// blog.elhacker.net/2026/12/what sapp-notificara-llamadas-y-mensajes.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117858984965710704",
+          "date": "2026-12-27T15:29:50.713Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "iPhone 20 Pro: cómo sería su cristal frontal https:// blog.elhacker.net/2026/12/ipho ne-20-pro-como-seria-su-cristal.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117858863117616002",
+          "date": "2026-12-27T14:58:51.456Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Vida artificial: ¿qué necesita SpudCell para estar vivo? https:// blog.elhacker.net/2026/12/vida -artificial-que-necesita-spudcell.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117858749061915148",
+          "date": "2026-12-27T14:29:51.104Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "GTA VI con trazado de trayectorias y reconstrucción de rayos: una mejora espectacular https:// blog.elhacker.net/2026/12/gta- vi-con-trazado-de-trayectorias-y.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117858635073753220",
+          "date": "2026-12-27T14:00:51.784Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Ucrania usa drones terrestres para salvar a cuatro civiles de la zona de combate en Nochebuena aprovechando una tregua inestable https:// blog.elhacker.net/2026/12/ucra nia-usa-drones-terrestres-para.html",
+          "username": "elhackernet",
+          "link": "https://infosec.exchange/@elhackernet/117858627184239057",
+          "date": "2026-12-27T13:58:51.399Z",
+          "platform": "mastodon"
+        }
+      ]
+    },
+    {
+      "target": "UndercodeNews",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "mastodon.social",
+      "crawled_at": "2026-12-27T22:45:22.969430+00:00",
+      "platform": "mastodon",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    },
+    {
+      "target": "_r_netsec",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 5,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:24.179242+00:00",
+      "platform": "mastodon",
+      "top_users": [
+        [
+          "_r_netsec",
+          5
+        ]
+      ],
+      "hashtags": [],
+      "sample_texts": [
+        "Inferring Cross-Host Bug Bounty Exploit Chains with a 52-Predicate Knowledge Graph and 3-Layer Falko",
+        "Observing BGP during an RPKI outage https:// blog.cloudflare.com/bgp-during -rpki-outage"
+      ],
+      "sample_tweets": [
+        {
+          "text": "Inferring Cross-Host Bug Bounty Exploit Chains with a 52-Predicate Knowledge Graph and 3-Layer FalkorDB GraphRAG (Open Source) https:// shulkwisec.github.io/bb-huge-p ro/guide/knowledge-graph/",
+          "username": "_r_netsec",
+          "link": "https://infosec.exchange/@_r_netsec/117860069314217569",
+          "date": "2026-12-27T20:05:36.556Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Observing BGP during an RPKI outage https:// blog.cloudflare.com/bgp-during -rpki-outage",
+          "username": "_r_netsec",
+          "link": "https://infosec.exchange/@_r_netsec/117858693081784219",
+          "date": "2026-12-27T14:15:36.915Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "A Security Checklist for Choosing an LLM Inference Provider https:// hi120ki.github.io/blog/posts/2 0261226/",
+          "username": "_r_netsec",
+          "link": "https://infosec.exchange/@_r_netsec/117856176458466448",
+          "date": "2026-12-27T03:35:36.293Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "primitive-radar: spotting new cloud attack primitives from AWS, GCP, Azure, and Graph SDK diffs https:// tresscross.blog/blog/technical +blogs/primitive-radar+-+spotting+new+cloud+attack+primitives+the+day+the+sdk+ships+them",
+          "username": "_r_netsec",
+          "link": "https://infosec.exchange/@_r_netsec/117855468660887462",
+          "date": "2026-12-27T00:35:36.158Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Pre-audit hygiene checklist for small teams entering enterprise sales https:// saascalcpro.com/soc2-gdpr-read iness-self-check/",
+          "username": "_r_netsec",
+          "link": "https://infosec.exchange/@_r_netsec/117854760876146952",
+          "date": "2026-12-26T21:35:36.220Z",
+          "platform": "mastodon"
+        }
+      ]
+    },
+    {
+      "target": "securityaffairs",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 12,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:25.440235+00:00",
+      "platform": "mastodon",
+      "top_users": [
+        [
+          "securityaffairs",
+          12
+        ]
+      ],
+      "hashtags": [
+        "CYBERSECURITY"
+      ],
+      "sample_texts": [
+        "# Vodafone UK Contacts 25,000 Customers After Cyberattack https:// securityaffairs.com/206666/dat a-",
+        "SECURITY AFFAIRS # AI -#CYBERSECURITY # NEWSLETTER ROUND 14 https:// securityaffairs.com/206653/ai/ "
+      ],
+      "sample_tweets": [
+        {
+          "text": "# Vodafone UK Contacts 25,000 Customers After Cyberattack https:// securityaffairs.com/206666/dat a-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html # securityaffairs # hacking",
+          "username": "securityaffairs",
+          "link": "https://infosec.exchange/@securityaffairs/117860521255418052",
+          "date": "2026-12-27T22:00:32.633Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "SECURITY AFFAIRS # AI -#CYBERSECURITY # NEWSLETTER ROUND 14 https:// securityaffairs.com/206653/ai/ security-affairs-ai-cybersecurity-newsletter-round-14.html # securityaffairs # hacking",
+          "username": "securityaffairs",
+          "link": "https://infosec.exchange/@securityaffairs/117859874594258113",
+          "date": "2026-12-27T19:16:05.367Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "# Russia Suspected of # GPS # Spoofing Against Thousands of British Flights https:// securityaffairs.com/206627/cyb er-warfare-2/russia-suspected-of-gps-spoofing-against-thousands-of-british-flights.html # securityaffairs # hacking",
+          "username": "securityaffairs",
+          "link": "https://infosec.exchange/@securityaffairs/117859445784637047",
+          "date": "2026-12-27T17:27:02.251Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "SECURITY AFFAIRS # MALWARE # NEWSLETTER ROUND 128 https:// securityaffairs.com/206609/bre aking-news/security-affairs-malware-newsletter-round-128.html # securityaffairs # hacking",
+          "username": "securityaffairs",
+          "link": "https://infosec.exchange/@securityaffairs/117859176086721609",
+          "date": "2026-12-27T16:18:26.990Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Security Affairs # newsletter Round 610 by # Pierluigi # Paganini – INTERNATIONAL EDITION https:// securityaffairs.com/206578/bre aking-news/security-affairs-newsletter-round-610-by-pierluigi-paganini-international-edition-2.html # securityaffairs # hacking",
+          "username": "securityaffairs",
+          "link": "https://infosec.exchange/@securityaffairs/117858839530456819",
+          "date": "2026-12-27T14:52:51.548Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "# Orlando # Health Confirms # Artex # AI Cyberattack Behind # Hospital IT Outage https:// securityaffairs.com/206556/ai/ orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html # securityaffairs # hacking",
+          "username": "securityaffairs",
+          "link": "https://infosec.exchange/@securityaffairs/117857308404683425",
+          "date": "2026-12-27T08:23:28.424Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "# AI -Powered Cyberattacks Hit More Than 50 Chinese Payment Firms https:// securityaffairs.com/206545/hac king/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html # securityaffairs # hacking # China",
+          "username": "securityaffairs",
+          "link": "https://infosec.exchange/@securityaffairs/117855352013248520",
+          "date": "2026-12-27T00:05:56.257Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "# Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access https:// securityaffairs.com/206516/sec urity/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html # securityaffairs # hacking",
+          "username": "securityaffairs",
+          "link": "https://infosec.exchange/@securityaffairs/117853930192879213",
+          "date": "2026-12-26T18:04:21.000Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "# Lazarus Rewrites # BLINDINGCAN # Backdoor After Intrusion in Japan https:// securityaffairs.com/206492/cyb er-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html # securityaffairs # hacking",
+          "username": "securityaffairs",
+          "link": "https://infosec.exchange/@securityaffairs/117853069315034509",
+          "date": "2026-12-26T14:25:25.047Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "THE CYBERCRIME FACTORY: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence https://www. amazon.com/dp/B0HX9FLHWZ/",
+          "username": "securityaffairs",
+          "link": "https://infosec.exchange/@securityaffairs/117851485527998237",
+          "date": "2026-12-26T07:42:38.373Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "CVE-2026-159651: Google Uncovers Hidden Root # Backdoor in # Linux Anacron https:// securityaffairs.com/206448/sec urity/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html # securityaffairs # hacking",
+          "username": "securityaffairs",
+          "link": "https://infosec.exchange/@securityaffairs/117851483764378312",
+          "date": "2026-12-26T07:42:11.464Z",
+          "platform": "mastodon"
+        },
+        {
+          "text": "Attackers Exploit # Coinbase Software Flaw to Steal $85 million https:// securityaffairs.com/206468/cyb er-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html # securityaffairs # hacking # Bitcoin",
+          "username": "securityaffairs",
+          "link": "https://infosec.exchange/@securityaffairs/117849530152868707",
+          "date": "2026-12-25T23:25:21.719Z",
+          "platform": "mastodon"
+        }
+      ]
+    },
+    {
+      "target": "0xor0ne",
+      "type": "account",
+      "group": "mastodon",
+      "tweet_count": 0,
+      "thread_count": 0,
+      "method": "mastodon_api",
+      "instance_used": "infosec.exchange",
+      "crawled_at": "2026-12-27T22:45:26.711720+00:00",
+      "platform": "mastodon",
+      "top_users": [],
+      "hashtags": [],
+      "sample_texts": [],
+      "sample_tweets": []
+    }
+  ],
+  "top_words": [
+    [
+      "cve",
+      69
+    ],
+    [
+      "cybersecurity",
+      53
+    ],
+    [
+      "data",
+      45
+    ],
+    [
+      "vulnerability",
+      45
+    ],
+    [
+      "security",
+      34
+    ],
+    [
+      "bank",
+      34
+    ],
+    [
+      "confirmed",
+      34
+    ],
+    [
+      "actor",
+      31
+    ],
+    [
+      "html",
+      31
+    ],
+    [
+      "net",
+      26
+    ],
+    [
+      "ransomware",
+      26
+    ],
+    [
+      "details",
+      25
+    ],
+    [
+      "dec",
+      25
+    ],
+    [
+      "critical",
+      25
+    ],
+    [
+      "blog",
+      24
+    ],
+    [
+      "affected",
+      23
+    ],
+    [
+      "numbers",
+      23
+    ],
+    [
+      "claims",
+      23
+    ],
+    [
+      "information",
+      23
+    ],
+    [
+      "incident",
+      22
+    ]
+  ],
+  "top_hashtags": [
+    [
+      "cybersecurity",
+      23
+    ],
+    [
+      "darkweb",
+      19
+    ],
+    [
+      "ddw",
+      18
+    ],
+    [
+      "databreach",
+      9
+    ],
+    [
+      "threatintelligence",
+      5
+    ],
+    [
+      "banking",
+      3
+    ],
+    [
+      "39",
+      3
+    ],
+    [
+      "ai",
+      2
+    ],
+    [
+      "fintech",
+      2
+    ],
+    [
+      "france",
+      2
+    ]
+  ],
+  "top_mentions": [
+    [
+      "reach2ratan",
+      1
+    ],
+    [
+      "smenikdov",
+      1
+    ]
+  ],
+  "top_users": [
+    [
+      "@DailyDarkWeb",
+      20
+    ],
+    [
+      "TheHackerWire",
+      20
+    ],
+    [
+      "elhackernet",
+      20
+    ],
+    [
+      "@FalconFeedsio",
+      19
+    ],
+    [
+      "securityaffairs",
+      12
+    ],
+    [
+      "vuldb",
+      8
+    ],
+    [
+      "eyalestrin",
+      8
+    ],
+    [
+      "GossiTheDog",
+      6
+    ],
+    [
+      "_r_netsec",
+      5
+    ],
+    [
+      "@boannews",
+      4
+    ]
+  ],
+  "llm_summary": "",
+  "llm_top_tweets": [],
+  "news_articles": [
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain",
+      "source": "TheHackerNews",
+      "published_kst": "26/12/26 17:47 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 1",
+      "source": "TheHackerNews",
+      "published_kst": "26/12/26 15:46 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 a",
+      "source": "TheHackerNews",
+      "published_kst": "26/12/26 07:10 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.\nThe post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
+      "source": "SecurityWeek",
+      "published_kst": "26/12/25 21:33 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.\nThe post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "published_kst": "26/12/24 21:34 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.\nThe post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
+      "source": "SecurityWeek",
+      "published_kst": "26/12/24 21:25 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+      "source": "DarkReading",
+      "published_kst": "26/12/24 23:30 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+      "source": "DarkReading",
+      "published_kst": "26/12/24 23:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+      "source": "DarkReading",
+      "published_kst": "26/12/24 07:51 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "link": "https://isc.sans.edu/diary/rss/33656",
+      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.&#xd;",
+      "source": "SANS ISC",
+      "published_kst": "26/12/27 18:37 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "link": "https://isc.sans.edu/diary/rss/33654",
+      "summary": "Wireshark has a new, nifty feature: distribution statistics.&#xd;",
+      "source": "SANS ISC",
+      "published_kst": "26/12/25 19:15 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "link": "https://isc.sans.edu/diary/rss/33650",
+      "summary": "Wireshark has a new feature: process metadata capture.&#xd;",
+      "source": "SANS ISC",
+      "published_kst": "26/12/23 17:24 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "source": "BleepingComputer",
+      "published_kst": "26/12/28 01:40 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "source": "BleepingComputer",
+      "published_kst": "26/12/28 00:37 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "source": "BleepingComputer",
+      "published_kst": "26/12/27 01:49 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today",
+      "source": "Krebs on Security",
+      "published_kst": "26/12/22 08:05 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercr",
+      "source": "Krebs on Security",
+      "published_kst": "26/12/16 12:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a",
+      "source": "Krebs on Security",
+      "published_kst": "26/12/11 22:07 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+      "summary": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.\nThe post Exposed servers reveal how AI agents are going after the US government appea",
+      "source": "CyberScoop",
+      "published_kst": "26/12/25 03:55 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+      "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+      "summary": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth.\nThe post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop.",
+      "source": "CyberScoop",
+      "published_kst": "26/12/25 02:36 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+      "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+      "summary": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government.\nThe post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop.",
+      "source": "CyberScoop",
+      "published_kst": "26/12/24 23:56 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "summary": "Scientists are warning that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.",
+      "source": "Schneier on Security",
+      "published_kst": "26/12/28 07:45 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Anthropic’s 222 Cryptography Research Results",
+      "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren&#8217;t very positive:\nTakeaway:\nAI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes",
+      "source": "Schneier on Security",
+      "published_kst": "26/12/28 07:45 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Anthropic’s Offer to Fund Biology Research",
+      "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian.\nAI is coming for biology.\nLast week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic",
+      "source": "Schneier on Security",
+      "published_kst": "26/12/28 07:45 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "How to set up your new phone safely this Christmas",
+      "link": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
+      "summary": "The first hour with a new phone decides how safe it will be. Here's how to move your data without losing anything, lock it down, and set up a child's first phone.",
+      "source": "Malwarebytes Labs",
+      "published_kst": "26/12/24 20:49 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026",
+      "link": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026",
+      "summary": "Malwarebytes Premium Security was the only product to earn Level 1 Certification in every MRG Effitas consumer security assessment this year.",
+      "source": "Malwarebytes Labs",
+      "published_kst": "26/12/24 18:06 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Apple fixes exploited iPhone flaw in latest security update",
+      "link": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
+      "summary": "Update now: Apple has released security fixes for iPhone, iPad, Mac, and other devices, including a flaw used in targeted attacks.",
+      "source": "Malwarebytes Labs",
+      "published_kst": "26/12/23 21:05 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "21st December– Threat Intelligence Report",
+      "link": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+      "summary": "For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment syste",
+      "source": "Check Point Research",
+      "published_kst": "26/12/22 02:23 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+      "link": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
+      "summary": "Key Findings&#160; The Vulnerability&#160; CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications. A single GET request combines a cookieless session token with path traversal to reach a built-in ASP.NET page. The attacker’s code runs whi",
+      "source": "Check Point Research",
+      "published_kst": "26/12/17 00:07 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [
+          "CVE-2026-142748"
+        ],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "14th December– Threat Intelligence Report",
+      "link": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
+      "summary": "For the latest discoveries in cyber research for the week of 14th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Attackers targeted Greek state IT infrastructure supporting online tax services and hundreds of government applications, prompting security measures",
+      "source": "Check Point Research",
+      "published_kst": "26/12/15 00:52 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "How to Build a Threat Actor Profile for Your Organization",
+      "link": "https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future",
+      "summary": "Learn how to build a threat actor profile for your organization, from data collection to tracking, attribution signals, and operational use cases.",
+      "source": "Recorded Future",
+      "published_kst": "26/12/18 09:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "CTEM is Only as Good as the Intelligence Behind it",
+      "link": "https://www.recordedfuture.com/blog/ctem-threat-intelligence",
+      "summary": "Discover how threat intelligence enhances Continuous Threat Exposure Management (CTEM) by prioritizing real risks and streamlining remediation.",
+      "source": "Recorded Future",
+      "published_kst": "26/12/17 09:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
+      "link": "https://www.recordedfuture.com/blog/nemesiis-vulnerability-fix",
+      "summary": "Two exploited Microsoft IIS flaws (including NemesIIS) were patched days apart. Attack Surface Intelligence has signatures for both, so you can find unpatched servers without running the exploit.",
+      "source": "Recorded Future",
+      "published_kst": "26/12/16 09:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [
+          "CVE-2026-142748"
+        ],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "ARTEX Has Called In Your Access Debt",
+      "link": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
+      "summary": "",
+      "source": "Crowdstrike Blog",
+      "published_kst": "26/12/23 14:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+      "link": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+      "summary": "",
+      "source": "Crowdstrike Blog",
+      "published_kst": "26/12/18 15:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+      "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+      "summary": "",
+      "source": "Crowdstrike Blog",
+      "published_kst": "26/12/15 15:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+      "source": "Securelist (Kaspersky)",
+      "published_kst": "26/12/24 17:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
+      "source": "Securelist (Kaspersky)",
+      "published_kst": "26/12/23 19:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "How I taught a fly to detect vishing emails",
+      "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
+      "source": "Securelist (Kaspersky)",
+      "published_kst": "26/12/22 17:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "2026 Wrapped: Unit 42 Insights Edition",
+      "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+      "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. \nThe post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42.",
+      "source": "Unit42 (Palo Alto)",
+      "published_kst": "26/12/24 08:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers.\nThe post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42.",
+      "source": "Unit42 (Palo Alto)",
+      "published_kst": "26/12/23 08:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies.\nThe post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42.",
+      "source": "Unit42 (Palo Alto)",
+      "published_kst": "26/12/22 07:15 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit",
+      "link": "https://blog.qualys.com/category/product-tech",
+      "summary": "Key Takeaways The Code has been updated. Version 1.1 of the UK Telecommunications Security Code of Practice was issued on July 14, 2026. Deadlines are close. Several groups of measures are due by March 31, 2027, with new v1.1 measures following from 2028 to 2029. Penalties are significant. Fines can",
+      "source": "Qualys Blog",
+      "published_kst": "26/12/25 01:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Australia’s Cyber Incidents: Lessons in Exposure Management and Risk Reduction",
+      "link": "https://blog.qualys.com/category/qualys-insights",
+      "summary": "Executive Summary Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian industries, including retail, hospitality, healthcare, financial services, logistics, technology, and government, highlighting the breadth of cyber exposure across sectors. Amid",
+      "source": "Qualys Blog",
+      "published_kst": "26/12/22 19:22 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+      "link": "https://blog.qualys.com/category/product-tech",
+      "summary": "Executive Summary PHP shipped security releases for every supported branch on December 17, 2026. The new versions are 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1, and each one fixes the same 15 CVEs. PHP rated five of them Critical. Two are use-after-free bugs in the Apache module (mod_php). The other",
+      "source": "Qualys Blog",
+      "published_kst": "26/12/18 17:25 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다",
+      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210539",
+      "summary": "한국에서도 사업을 운영하는 글로벌 커피 생두 직거래 플랫폼 티피카(TYPICA)가 이전 위탁업체의 해킹으로 고객정보 2,101건이 외부에 유출된 사실을 확인했다. 특히 위탁계약 종료 당시 삭제를 요청했던 고객정보가 위탁업체 시스템에 남아 있다가 유출된 것으로 드러났다.티피카 공식 한국어 홈페이지를 확인한 결과, 티피카는 지난 22일 개인정보 유출 안내문과 사과문을 게시하고 사고 경위와 피해 범위 등을 공개했다.■ 위탁업체 테스트 서버 취약점 악용…고객정보 8개 항목 유출티피카에 따르면 지난 11월 14일 이전 시스템 운영 위탁업체인",
+      "source": "데일리시큐",
+      "published_kst": "26/12/28 07:45 KST",
+      "region": "domestic",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
+      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
+      "summary": "국내 게임기업 웹젠(WEBZEN)이 모바일 게임 ‘뮤 모나크’에 이어 글로벌 온라인 게임 ‘뮤 온라인(MU Online)’에서도 외부 해킹 공격으로 이용자 개인정보가 유출된 사실을 확인했다.28일 데일리시큐가 글로벌 뮤 온라인 공식 홈페이지를 확인한 결과, 웹젠은 지난 25일 개인정보 유출 사실을 알리는 공지문을 게시하고 사고 경위와 유출 항목, 대응 조치 등을 공개했다.■ 12월 초 외부 침입 발생…계정 아이디·이메일 유출웹젠에 따르면 이달 초 외부인의 비인가 접근으로 보안 침해사고가 발생했다. 사고 인지 이후 긴급 보안조치와 조",
+      "source": "데일리시큐",
+      "published_kst": "26/12/28 07:45 KST",
+      "region": "domestic",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성",
+      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210537",
+      "summary": "국내 수산식품 기업의 해외시장 진출과 수출을 지원하는 한국수산회의 수산식품 수출지원 플랫폼에서 외부 침입 정황이 확인됐다.한국수산회는 지난 25일 수산식품 수출지원 플랫폼 공식 공지사항을 통해 개인정보 유출 가능성을 안내했다.28일 내외경제TV가 해당 공지를 인용해 보도한 내용에 따르면 한국수산회는 지난 23일 서버 점검 과정에서 외부 침입 정황을 발견했다.개인정보 유출 의심 기간은 11월 26일부터 12월 23일까지 총 28일간이다.유출 가능성이 있는 개인정보는 이용자 이름, 휴대전화번호, 이메일 주소 등 3개 항목이다. 현재까지",
+      "source": "데일리시큐",
+      "published_kst": "26/12/28 07:45 KST",
+      "region": "domestic",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Ransom & Dark Web Issues 2026년 12월 4주차",
+      "link": "https://asec.ahnlab.com/ko/97313/",
+      "summary": "ASEC Blog를 통해 한 주간의 &#8216;Ransom &#38; Dark Web Issues&#8217; &#8211; 2026년 12월 4주차를 게시한다. &#160; &#160; &#160; &#160; &#160; The Gentlemen, 미국 반도체 기업 협력사 관련 기밀 문서 공개 예고 The Cabal, 미국 연방 우편 및 물류 기관 대상 데이터 탈취 주장 일본 자동차 제조 기업의 과거 유출 개인정보, 사이버 범죄 포럼에서 재공유 정황 [&#8230;]",
+      "source": "AhnLab ASEC",
+      "published_kst": "26/12/23 00:00 KST",
+      "region": "domestic",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "PHP2Shell 이후 석 달 연속 Critical : PHP 2026년 12월 17일 보안 릴리스 치명적 취약점 5건 정리",
+      "link": "https://asec.ahnlab.com/ko/97276/",
+      "summary": "바쁘신 분들을 위한 세 줄 요약 1. PHP가 2026년 12월 17일 보안 릴리스(8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1)로 CVE 15건을 수정했고, 그중 GHSA 심각도가 Critical인 5건은 문자셋 이스케이프 우회 2건, mod_php 메모리 손상 2건, OPcache JIT 메모리 손상 1건으로 나뉘며, 2026-12-17 기준으로 5건 모두 CISA KEV에 등재되지 않았고 실제 악용 보고도 확인되지 않았다. 2. 가장 먼저 [&#8230;]",
+      "source": "AhnLab ASEC",
+      "published_kst": "26/12/22 00:00 KST",
+      "region": "domestic",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "2026년 11월 주요 APT 그룹 동향",
+      "link": "https://asec.ahnlab.com/ko/97206/",
+      "summary": "목적 및 범위 2026년 11월 공개된 주요 APT 활동을 정리한 보고서이다. 정상 소프트웨어와 개발 환경 악용, 공개 서비스 취약점 악용, C2 은닉, 정보 탈취와 장기 접근 확보가 핵심 동향으로 제시되었다. 지역별 주요 APT 그룹 현황 북한. Famous Chollima는 가짜 채용 과정과 npm 스크립트, Git clean 필터, IDE 자동 실행 기능을 이용해 개발자 시스템을 감염시켰다. PolinRider는 [&#8230;]",
+      "source": "AhnLab ASEC",
+      "published_kst": "26/12/18 00:00 KST",
+      "region": "domestic",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "AI 에이전트 스킬 디렉터리(skills.sh) 순위를 조작한 인포스틸러 유포 캠페인 'LeaderboardCoup' 주의",
+      "link": "https://blog.alyac.co.kr/5808",
+      "summary": "&nbsp;\nAI&nbsp;코딩&nbsp;에이전트용&nbsp;스킬&nbsp;디렉터리인&nbsp;skills.sh의&nbsp;인기&nbsp;순위를&nbsp;조작해&nbsp;Windows&nbsp;인포스틸러를&nbsp;유포하는&nbsp;대규모&nbsp;공급망&nbsp;공격&nbsp;캠페인이&nbsp;확인되었습니다.&nbsp;해외&nbsp;보안&nbsp;기업&nbsp;JFrog는&nbsp;이&nbsp;캠페인을&nbsp;'LeaderboardCoup'으로&nbsp;명명했습니다.\n&nbsp;\n공격자는 무료 정적 호스팅 서비스 surge",
+      "source": "이스트시큐리티 알약",
+      "published_kst": "26/12/24 15:17 KST",
+      "region": "domestic",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "AI 기업 채용 미끼로 기업 계정과 2단계 인증까지 실시간 탈취하는 피싱 주의",
+      "link": "https://blog.alyac.co.kr/5807",
+      "summary": "생성형 AI 제작 이미지\n\n\n\n&nbsp;\n 최근 해외에서는 임직원 계정 하나가 피싱으로 탈취되면서 시작된 대규모 정보 유출 사고가 잇따르고 있으며, 국내에서도 대형 유출 사고가 이어지며 계정 보안에 대한 우려가 커지고 있습니다. 공격자는 이제 비밀번호만 노리지 않습니다. 2단계 인증(2FA) 코드와 승인까지 함께 빼앗아, 기업이 다중 인증(MFA)을 적용해 두었더라도 정상 임직원처럼 클라우드 메일&middot;문서&middot;사내 시스템에 로그인 할 수 있습니다.\n&nbsp;\nESRC는 AI 기업 Anthropic의 비공개 채용",
+      "source": "이스트시큐리티 알약",
+      "published_kst": "26/12/22 12:38 KST",
+      "region": "domestic",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "연말정산 안내 사칭 메일로 유포되는 Quasar RAT 악성코드 주의",
+      "link": "https://blog.alyac.co.kr/5806",
+      "summary": "생성형 AI 제작 이미지\n\n\n&nbsp;\n&nbsp;\n이스트시큐리티 대응센터(ESRC)에서 운영 중인 TDS(Threat Detection System) 이메일 모니터링 시스템을 통해, 국내 연구기관 인사부의 연말정산 안내를 사칭한 피싱 메일이 유포 중인 것으로 확인되었습니다. 본 메일은 첨부 PDF의 링크로 암호가 걸린 압축파일을 내려받게 하고, 그 안의 배치(BAT) 파일을 실행하도록 유도해 최종적으로 원격 제어 악성코드인 Quasar RAT를 감염시킵니다.\n&nbsp;\n[그림 1] TDS 이메일 모니터링 시스템에서 탐지된 피싱",
+      "source": "이스트시큐리티 알약",
+      "published_kst": "26/12/21 18:06 KST",
+      "region": "domestic",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "#StopRansomware: SafePay Ransomware",
+      "link": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a",
+      "summary": "Advisory at a Glance\n\n\n\nTitle\n#StopRansomware: SafePay Ransomware\n\n\nOriginal Publication&nbsp;\nOctober 20, 2026\n\n\nExecutive Summary\n\nThis advisory details recent activity by the SafePay ransomware group. SafePay actors have been highly active since August 2024, targeting businesses and critical infr",
+      "source": "CISA Alerts",
+      "published_kst": "26/10/20 04:18 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data",
+      "link": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-281a",
+      "summary": "Advisory at a Glance&nbsp;\n\n\n\n\n\n\nTitle&nbsp;\n\n\n\n\n\n\nChinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data&nbsp;\n\n\n\n\n\n\n\n\nOriginal Publication&nbsp;\n\n\n\n\n\n\nOctober 8, 2026&nbsp;\n\n\n\n\n\n\n\n\nExecutive Summary&nbsp;\n\n\n\n\n\n\nChinese government-linked",
+      "source": "CISA Alerts",
+      "published_kst": "26/10/07 01:22 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies",
+      "link": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+      "summary": "Executive summary\nChina-based artificial intelligence (AI) companies are conducting systematic extraction of proprietary functionalities and capabilities of U.S. AI companies’ models through industrial-scale knowledge distillation campaigns that form the core—not merely a supplement—of their AI deve",
+      "source": "CISA Alerts",
+      "published_kst": "26/09/05 01:12 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.\nThe following versions of Tycon Systems TPDIN-SC48-20 are a",
+      "source": "CISA ICS Advisories",
+      "published_kst": "26/12/17 21:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution.\nThe following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected:\n\nZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 (CVE-2026-147761)",
+      "source": "CISA ICS Advisories",
+      "published_kst": "26/12/17 21:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [
+          "CVE-2026-147761"
+        ],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    },
+    {
+      "title": "Tenda Technology Co. HG15",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service.\nThe following versions of Tenda Technology Co. HG15 are affected:\n\nTenda HG15 AX1500 Wi-Fi VoIP X",
+      "source": "CISA ICS Advisories",
+      "published_kst": "26/12/17 21:00 KST",
+      "region": "international",
+      "ioc": {
+        "cves": [],
+        "ips": [],
+        "domains": [],
+        "hashes": [],
+        "urls": []
+      }
+    }
+  ],
+  "platform_summary": {
+    "x": {
+      "targets": 50,
+      "tweets": 56
+    },
+    "mastodon": {
+      "targets": 20,
+      "tweets": 84
+    }
+  },
+  "x_status": "ok"
+}

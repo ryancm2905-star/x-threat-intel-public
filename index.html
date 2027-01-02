@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X 위협 인텔리전스 대시보드</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0f172a; color: #e2e8f0; line-height: 1.6; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 24px; }
+  header { border-bottom: 1px solid #1e293b; padding-bottom: 20px; margin-bottom: 28px; }
+  header h1 { font-size: 1.6rem; color: #f1f5f9; }
+  header .meta { color: #64748b; font-size: 0.85rem; margin-top: 4px; }
+  .stats-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-bottom: 28px; }
+  .stat-card { background: #1e293b; border-radius: 10px; padding: 18px; text-align: center; }
+  .stat-card .num { font-size: 2rem; font-weight: 700; }
+  .stat-card .label { font-size: 0.8rem; color: #94a3b8; margin-top: 4px; }
+  .threat-score { color: #6b7280; }
+  .x-status-banner { background: #7c2d12; color: #fed7aa; border-radius: 8px; padding: 12px 16px; margin: 12px 0 20px; font-size: 0.9rem; }
+  .platform-stats-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 24px; }
+  .platform-stat-card { background: #1e293b; border-radius: 10px; padding: 14px; text-align: center; }
+  .platform-stat-fail { background: #4c1d1d; }
+  .platform-stat-icon { font-size: 1.4rem; }
+  .platform-stat-name { font-size: 0.8rem; color: #94a3b8; margin-top: 2px; }
+  .platform-stat-value { font-size: 0.95rem; font-weight: 600; margin-top: 4px; }
+  .platform-tabs { display: flex; gap: 8px; margin-bottom: 12px; }
+  .platform-tab { background: #1e293b; color: #94a3b8; border: 1px solid #334155; border-radius: 8px; padding: 6px 14px; font-size: 0.85rem; cursor: pointer; }
+  .platform-tab.active { background: #3b82f6; color: #f1f5f9; border-color: #3b82f6; }
+  section { margin-bottom: 32px; }
+  section h2 { font-size: 1.1rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 14px; border-left: 3px solid #3b82f6; padding-left: 10px; }
+  .llm-box { background: #1e293b; border-radius: 10px; padding: 20px; font-size: 0.9rem; line-height: 1.8; }
+  .llm-box h2, .llm-box h3 { color: #60a5fa; margin: 12px 0 6px; }
+  .llm-box li { margin-left: 20px; margin-bottom: 4px; }
+  .llm-box strong { color: #fbbf24; }
+  .llm-box code { background: #0f172a; padding: 1px 5px; border-radius: 3px; font-size: 0.85em; }
+  .llm-box a { color: #7dd3fc; text-decoration: underline; text-underline-offset: 2px; }
+  .llm-box a:hover { color: #bae6fd; }
+  .cve-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+  .cve-card { background: #1e293b; border-radius: 10px; padding: 14px 16px; border-left: 3px solid #ef4444; }
+  .cve-id { font-weight: 700; color: #fca5a5; font-size: 0.9rem; display: flex; align-items: center; gap: 8px; }
+  .cve-severity { background: #7f1d1d; color: #fecaca; font-size: 0.7rem; padding: 2px 8px; border-radius: 20px; font-weight: 600; }
+  .cve-detail { font-size: 0.83rem; color: #cbd5e1; margin-top: 6px; line-height: 1.5; }
+  .trend-box { background: #1e293b; border-radius: 10px; padding: 20px; }
+  .trend-svg { width: 100%; height: auto; overflow: visible; }
+  .trend-svg .grid-line { stroke: #334155; stroke-width: 1; }
+  .trend-svg .axis-label { fill: #64748b; font-size: 10px; }
+  .trend-svg .avg-line { stroke: #64748b; stroke-width: 1; stroke-dasharray: 4 3; }
+  .trend-svg .avg-label { fill: #94a3b8; font-size: 10px; font-style: italic; }
+  .trend-svg .trend-line { fill: none; stroke: #3b82f6; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+  .trend-svg .trend-area { fill: #3b82f6; opacity: 0.10; }
+  .trend-svg .trend-dot { stroke: #1e293b; stroke-width: 2; cursor: pointer; }
+  .trend-svg .trend-value-label { fill: #cbd5e1; font-size: 10px; font-weight: 600; }
+  .trend-caption { margin-top: 10px; font-size: 0.82rem; color: #94a3b8; text-align: center; }
+  .trend-caption strong { color: #e2e8f0; }
+  .trend-empty { color: #64748b; font-size: 0.85rem; text-align: center; padding: 20px 0; }
+  .keyword-badge-row { display: flex; flex-wrap: wrap; gap: 10px; }
+  .keyword-badge { display: inline-flex; align-items: center; gap: 6px; background: #0f172a; border: 1px solid #334155; color: #e2e8f0; padding: 6px 14px; border-radius: 20px; font-size: 0.88rem; font-weight: 600; }
+  .keyword-badge small { color: #64748b; font-weight: 500; }
+  .kw-rank { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; background: #3b82f6; color: white; border-radius: 50%; font-size: 0.7rem; font-weight: 700; }
+  .channel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+  .channel-card { background: #1e293b; border-radius: 10px; padding: 18px; text-align: center; }
+  .channel-icon { font-size: 1.6rem; }
+  .channel-num { font-size: 1.8rem; font-weight: 700; color: #f1f5f9; margin-top: 4px; }
+  .channel-label { font-size: 0.85rem; color: #94a3b8; margin-top: 2px; font-weight: 600; }
+  .channel-detail { font-size: 0.75rem; color: #64748b; margin-top: 6px; line-height: 1.5; }
+  .tweet-card { background: #1e293b; border-radius: 10px; padding: 16px; margin-bottom: 12px; border-left: 3px solid #3b82f6; }
+  .tweet-header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; flex-wrap: wrap; }
+  .rank { font-weight: 700; color: #60a5fa; }
+  .threat-badge { padding: 2px 8px; border-radius: 20px; font-size: 0.75rem; color: white; }
+  .username { color: #60a5fa; text-decoration: none; font-weight: 600; }
+  .username:hover { text-decoration: underline; }
+  .date { color: #64748b; font-size: 0.8rem; margin-left: auto; }
+  .tweet-text { font-size: 0.9rem; margin-bottom: 8px; }
+  .reason { font-size: 0.8rem; color: #94a3b8; background: #0f172a; padding: 6px 10px; border-radius: 6px; }
+  .words-box { background: #1e293b; border-radius: 10px; padding: 20px; }
+  .word-tag { display: inline-block; margin: 4px; color: #60a5fa; font-weight: 600; }
+  .word-tag small { color: #64748b; font-size: 0.7em; }
+  .hashtag-tag { display: inline-block; background: #1e3a5f; color: #93c5fd; padding: 3px 10px; border-radius: 20px; margin: 4px; font-size: 0.85rem; }
+  .hashtag-tag small { color: #64748b; }
+  table { width: 100%; border-collapse: collapse; background: #1e293b; border-radius: 10px; overflow: hidden; }
+  th { background: #0f172a; color: #64748b; font-size: 0.75rem; text-transform: uppercase; padding: 10px 14px; text-align: left; }
+  td { padding: 10px 14px; border-bottom: 1px solid #0f172a; font-size: 0.87rem; }
+  tr:last-child td { border-bottom: none; }
+  .bar { height: 6px; background: #3b82f6; border-radius: 3px; min-width: 4px; }
+  .method-badge { background: #064e3b; color: #6ee7b7; padding: 2px 8px; border-radius: 10px; font-size: 0.75rem; }
+  .time { color: #64748b; font-size: 0.8rem; }
+  .clickable-row { cursor: pointer; transition: background 0.15s; }
+  .clickable-row:hover { background: #263248 !important; }
+  .view-icon { font-size: 0.75rem; opacity: 0.5; margin-left: 4px; }
+  .clickable-row:hover .view-icon { opacity: 1; }
+  /* 모달 */
+  .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.75); z-index: 1000; overflow-y: auto; padding: 20px; }
+  .modal-overlay.open { display: flex; align-items: flex-start; justify-content: center; }
+  .modal-box { background: #1e293b; border-radius: 14px; width: 100%; max-width: 760px; margin: auto; overflow: hidden; }
+  .modal-header { background: #0f172a; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; }
+  .modal-header h3 { font-size: 1rem; color: #f1f5f9; }
+  .modal-header .close-btn { background: none; border: none; color: #94a3b8; font-size: 1.4rem; cursor: pointer; line-height: 1; }
+  .modal-header .close-btn:hover { color: #f1f5f9; }
+  .modal-body { padding: 16px 20px; max-height: 70vh; overflow-y: auto; }
+  .modal-tweet { border-bottom: 1px solid #0f172a; padding: 12px 0; }
+  .modal-tweet:last-child { border-bottom: none; }
+  .modal-tweet-meta { display: flex; gap: 10px; align-items: center; margin-bottom: 6px; flex-wrap: wrap; }
+  .modal-tweet-user { color: #60a5fa; font-weight: 600; font-size: 0.85rem; text-decoration: none; }
+  .modal-tweet-user:hover { text-decoration: underline; }
+  .modal-tweet-date { color: #64748b; font-size: 0.78rem; margin-left: auto; }
+  .modal-tweet-text { font-size: 0.87rem; line-height: 1.6; color: #cbd5e1; }
+  .modal-tweet-link { display: inline-block; margin-top: 6px; font-size: 0.78rem; color: #3b82f6; text-decoration: none; }
+  .modal-tweet-link:hover { text-decoration: underline; }
+  .modal-empty { color: #64748b; text-align: center; padding: 30px 0; font-size: 0.9rem; }
+  footer { text-align: center; color: #334155; font-size: 0.8rem; padding: 20px 0; border-top: 1px solid #1e293b; margin-top: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>🛡️ X 사이버 위협 인텔리전스 대시보드</h1>
+    <div class="meta">마지막 업데이트: 2027-01-02 17:48 KST</div>
+  </header>
+
+  <div class="x-status-banner">🔵 X(Nitter) 수집 실패 — 현재 Nitter 인스턴스 장애로 건너뛰었습니다. Bluesky/Mastodon 결과만 표시됩니다.</div>
+
+  <div class="platform-stats-row">
+        <div class="platform-stat-card platform-stat-fail">
+            <div class="platform-stat-icon">🔵</div>
+            <div class="platform-stat-name">X</div>
+            <div class="platform-stat-value">수집 실패</div>
+        </div>
+        <div class="platform-stat-card">
+            <div class="platform-stat-icon">🐘</div>
+            <div class="platform-stat-name">Mastodon</div>
+            <div class="platform-stat-value">111건 / 타겟 20개</div>
+        </div>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="num">111</div>
+      <div class="label">수집된 트윗</div>
+    </div>
+    <div class="stat-card">
+      <div class="num">20</div>
+      <div class="label">모니터링 타겟</div>
+    </div>
+    <div class="stat-card">
+      <div class="num threat-score">?/10</div>
+      <div class="label">위협 수준 (알 수 없음)</div>
+    </div>
+    <div class="stat-card">
+      <div class="num">0</div>
+      <div class="label">주요 위협 트윗</div>
+    </div>
+  </div>
+
+
+  <section>
+    <h2>📈 위협 점수 추이 (최근 14회 수집)</h2>
+    <div class="trend-box"><svg viewBox="0 0 720 260" class="trend-svg" preserveAspectRatio="xMidYMid meet">
+      <rect x="40" y="20.0" width="660" height="41.2" fill="#ef4444" opacity="0.07"/><rect x="40" y="61.2" width="660" height="61.8" fill="#f97316" opacity="0.06"/><rect x="40" y="123.0" width="660" height="103.0" fill="#22c55e" opacity="0.05"/>
+      <line x1="40" y1="226.0" x2="700" y2="226.0" class="grid-line"/><text x="32" y="230.0" class="axis-label" text-anchor="end">0</text><line x1="40" y1="174.5" x2="700" y2="174.5" class="grid-line"/><text x="32" y="178.5" class="axis-label" text-anchor="end">2.5</text><line x1="40" y1="123.0" x2="700" y2="123.0" class="grid-line"/><text x="32" y="127.0" class="axis-label" text-anchor="end">5</text><line x1="40" y1="71.5" x2="700" y2="71.5" class="grid-line"/><text x="32" y="75.5" class="axis-label" text-anchor="end">7.5</text><line x1="40" y1="20.0" x2="700" y2="20.0" class="grid-line"/><text x="32" y="24.0" class="axis-label" text-anchor="end">10</text>
+      <path d="M 40.0,61.2 L 90.8,61.2 L 141.5,40.6 L 192.3,40.6 L 243.1,40.6 L 293.8,20.0 L 344.6,40.6 L 395.4,40.6 L 446.2,40.6 L 496.9,40.6 L 547.7,40.6 L 598.5,40.6 L 649.2,40.6 L 700.0,40.6 L 700.0,226.0 L 40.0,226.0 Z" class="trend-area"/>
+      <line x1="40" y1="42.1" x2="700" y2="42.1" class="avg-line"/><text x="700" y="37.1" class="avg-label" text-anchor="end">평균 8.9</text>
+      <path d="M 40.0,61.2 L 90.8,61.2 L 141.5,40.6 L 192.3,40.6 L 243.1,40.6 L 293.8,20.0 L 344.6,40.6 L 395.4,40.6 L 446.2,40.6 L 496.9,40.6 L 547.7,40.6 L 598.5,40.6 L 649.2,40.6 L 700.0,40.6" class="trend-line"/>
+      <circle cx="40.0" cy="61.2" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-05 01:56 KST · 위협 점수 8/10</title></circle><text x="40.0" y="49.2" class="trend-value-label" text-anchor="middle">8</text><circle cx="90.8" cy="61.2" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-07 02:01 KST · 위협 점수 8/10 (전회 대비 변동 없음)</title></circle><text x="90.8" y="81.2" class="trend-value-label" text-anchor="middle">8</text><circle cx="141.5" cy="40.6" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-07 12:17 KST · 위협 점수 9/10 (전회 대비 +1)</title></circle><text x="141.5" y="28.6" class="trend-value-label" text-anchor="middle">9</text><circle cx="192.3" cy="40.6" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-08 06:32 KST · 위협 점수 9/10 (전회 대비 변동 없음)</title></circle><text x="192.3" y="60.6" class="trend-value-label" text-anchor="middle">9</text><circle cx="243.1" cy="40.6" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-08 16:35 KST · 위협 점수 9/10 (전회 대비 변동 없음)</title></circle><text x="243.1" y="28.6" class="trend-value-label" text-anchor="middle">9</text><circle cx="293.8" cy="20.0" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-09 05:12 KST · 위협 점수 10/10 (전회 대비 +1)</title></circle><text x="293.8" y="40.0" class="trend-value-label" text-anchor="middle">10</text><circle cx="344.6" cy="40.6" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-09 15:36 KST · 위협 점수 9/10 (전회 대비 -1)</title></circle><text x="344.6" y="28.6" class="trend-value-label" text-anchor="middle">9</text><circle cx="395.4" cy="40.6" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-10 08:25 KST · 위협 점수 9/10 (전회 대비 변동 없음)</title></circle><text x="395.4" y="60.6" class="trend-value-label" text-anchor="middle">9</text><circle cx="446.2" cy="40.6" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-12 20:58 KST · 위협 점수 9/10 (전회 대비 변동 없음)</title></circle><text x="446.2" y="28.6" class="trend-value-label" text-anchor="middle">9</text><circle cx="496.9" cy="40.6" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-13 08:50 KST · 위협 점수 9/10 (전회 대비 변동 없음)</title></circle><text x="496.9" y="60.6" class="trend-value-label" text-anchor="middle">9</text><circle cx="547.7" cy="40.6" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-14 19:03 KST · 위협 점수 9/10 (전회 대비 변동 없음)</title></circle><text x="547.7" y="28.6" class="trend-value-label" text-anchor="middle">9</text><circle cx="598.5" cy="40.6" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-16 12:44 KST · 위협 점수 9/10 (전회 대비 변동 없음)</title></circle><text x="598.5" y="60.6" class="trend-value-label" text-anchor="middle">9</text><circle cx="649.2" cy="40.6" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-18 10:29 KST · 위협 점수 9/10 (전회 대비 변동 없음)</title></circle><text x="649.2" y="28.6" class="trend-value-label" text-anchor="middle">9</text><circle cx="700.0" cy="40.6" r="5" fill="#ef4444" class="trend-dot"><title>2026-12-19 10:16 KST · 위협 점수 9/10 (전회 대비 변동 없음)</title></circle><text x="700.0" y="60.6" class="trend-value-label" text-anchor="middle">9</text>
+      <text x="40.0" y="250" class="axis-label" text-anchor="middle">12/05 01시</text><text x="141.5" y="250" class="axis-label" text-anchor="middle">12/07 12시</text><text x="243.1" y="250" class="axis-label" text-anchor="middle">12/08 16시</text><text x="344.6" y="250" class="axis-label" text-anchor="middle">12/09 15시</text><text x="446.2" y="250" class="axis-label" text-anchor="middle">12/12 20시</text><text x="547.7" y="250" class="axis-label" text-anchor="middle">12/14 19시</text><text x="649.2" y="250" class="axis-label" text-anchor="middle">12/18 10시</text><text x="700.0" y="250" class="axis-label" text-anchor="middle">12/19 10시</text>
+    </svg><div class="trend-caption">기간 내 평균 <strong>8.9/10</strong> · 최고 <strong>10</strong> · 최저 <strong>8</strong> · 첫 리포트 대비 <strong>상승</strong> (8 → 9)</div></div>
+  </section>
+
+  <section>
+    <h2>🔑 이번 수집 TOP 키워드</h2>
+    <div class="words-box"><div class="keyword-badge-row"><span class="keyword-badge"><span class="kw-rank">1</span>cve <small>(70)</small></span><span class="keyword-badge"><span class="kw-rank">2</span>vulnerability <small>(45)</small></span><span class="keyword-badge"><span class="kw-rank">3</span>html <small>(29)</small></span><span class="keyword-badge"><span class="kw-rank">4</span>security <small>(28)</small></span><span class="keyword-badge"><span class="kw-rank">5</span>cybersecurity <small>(27)</small></span><span class="keyword-badge"><span class="kw-rank">6</span>blog <small>(25)</small></span><span class="keyword-badge"><span class="kw-rank">7</span>infosec <small>(23)</small></span><span class="keyword-badge"><span class="kw-rank">8</span>tenda <small>(21)</small></span><span class="keyword-badge"><span class="kw-rank">9</span>net <small>(21)</small></span><span class="keyword-badge"><span class="kw-rank">10</span>critical <small>(20)</small></span></div></div>
+  </section>
+
+  <section>
+    <h2>🗂️ 수집 채널별 분류</h2>
+    <div class="channel-grid">
+      <div class="channel-card">
+        <div class="channel-icon">🐦</div>
+        <div class="channel-num">111</div>
+        <div class="channel-label">트위터(X) 크롤링</div>
+        <div class="channel-detail">키워드/계정 기반 실시간 트윗</div>
+      </div>
+      <div class="channel-card">
+        <div class="channel-icon">🌍</div>
+        <div class="channel-num">51</div>
+        <div class="channel-label">해외 뉴스 · 블로그</div>
+        <div class="channel-detail">TheHackerNews(3), SecurityWeek(3), DarkReading(3), SANS ISC(3), BleepingComputer(3), Krebs on Security(3), CyberScoop(3), Schneier on Security(3), Malwarebytes Labs(3), Check Point Research(3), Recorded Future(3), Crowdstrike Blog(3), Securelist (Kaspersky)(3), Unit42 (Palo Alto)(3), Qualys Blog(3), CISA Alerts(3), CISA ICS Advisories(3)</div>
+      </div>
+      <div class="channel-card">
+        <div class="channel-icon">🇰🇷</div>
+        <div class="channel-num">9</div>
+        <div class="channel-label">국내 뉴스 · 블로그</div>
+        <div class="channel-detail">데일리시큐(3), AhnLab ASEC(3), 이스트시큐리티 알약(3)</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>🤖 AI 위협 분석 요약</h2>
+    <div class="llm-box"><p>LLM 분석 없음</p></div>
+  </section>
+
+
+  <section>
+    <h2>🔥 주요 위협 트윗 TOP 0</h2>
+    
+  </section>
+
+  <section>
+    <h2>📊 트렌드 키워드 (전체)</h2>
+    <div class="words-box"><span class="word-tag" style="font-size:34px">cve <small>(70)</small></span> <span class="word-tag" style="font-size:26px">vulnerability <small>(45)</small></span> <span class="word-tag" style="font-size:22px">html <small>(29)</small></span> <span class="word-tag" style="font-size:22px">security <small>(28)</small></span> <span class="word-tag" style="font-size:21px">cybersecurity <small>(27)</small></span> <span class="word-tag" style="font-size:21px">blog <small>(25)</small></span> <span class="word-tag" style="font-size:20px">infosec <small>(23)</small></span> <span class="word-tag" style="font-size:20px">tenda <small>(21)</small></span> <span class="word-tag" style="font-size:20px">net <small>(21)</small></span> <span class="word-tag" style="font-size:19px">critical <small>(20)</small></span> </div>
+  </section>
+
+  <section>
+    <h2>#️⃣ 해시태그</h2>
+    <div class="words-box"><span class="hashtag-tag">39 <small>20</small></span> <span class="hashtag-tag">quantum <small>1</small></span> </div>
+  </section>
+
+  <section>
+    <h2>📋 수집 현황</h2>
+    <div class="platform-tabs">
+        <button class="platform-tab active" data-filter="all" onclick="filterPlatform('all', this)">전체</button>
+        <button class="platform-tab" data-filter="x" onclick="filterPlatform('x', this)">🔵 X</button>
+        <button class="platform-tab" data-filter="bluesky" onclick="filterPlatform('bluesky', this)">🦋 Bluesky</button>
+        <button class="platform-tab" data-filter="mastodon" onclick="filterPlatform('mastodon', this)">🐘 Mastodon</button></div>
+    <table>
+      <thead><tr><th>타겟</th><th>트윗 수</th><th>비율</th><th>방법</th><th>수집 시각</th></tr></thead>
+      <tbody id="summaryTableBody">
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('TheHackerWire')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 TheHackerWire <span class="view-icon">👁</span></td>
+            <td>20</td>
+            <td><div class="bar" style="width:90px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('eyalestrin')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 eyalestrin <span class="view-icon">👁</span></td>
+            <td>20</td>
+            <td><div class="bar" style="width:90px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:48</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('elhackernet')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 elhackernet <span class="view-icon">👁</span></td>
+            <td>20</td>
+            <td><div class="bar" style="width:90px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:48</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('GossiTheDog')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 GossiTheDog <span class="view-icon">👁</span></td>
+            <td>13</td>
+            <td><div class="bar" style="width:58px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('vuldb')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 vuldb <span class="view-icon">👁</span></td>
+            <td>11</td>
+            <td><div class="bar" style="width:49px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('securityaffairs')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 securityaffairs <span class="view-icon">👁</span></td>
+            <td>9</td>
+            <td><div class="bar" style="width:40px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:48</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('codabar')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 codabar <span class="view-icon">👁</span></td>
+            <td>6</td>
+            <td><div class="bar" style="width:27px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('_r_netsec')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 _r_netsec <span class="view-icon">👁</span></td>
+            <td>5</td>
+            <td><div class="bar" style="width:22px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:48</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('briankrebs')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 briankrebs <span class="view-icon">👁</span></td>
+            <td>3</td>
+            <td><div class="bar" style="width:13px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('troyhunt')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 troyhunt <span class="view-icon">👁</span></td>
+            <td>3</td>
+            <td><div class="bar" style="width:13px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('SwiftOnSecurity')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 SwiftOnSecurity <span class="view-icon">👁</span></td>
+            <td>1</td>
+            <td><div class="bar" style="width:4px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('vxunderground')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 vxunderground <span class="view-icon">👁</span></td>
+            <td>0</td>
+            <td><div class="bar" style="width:0px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('cyb3rops')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 cyb3rops <span class="view-icon">👁</span></td>
+            <td>0</td>
+            <td><div class="bar" style="width:0px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('TheDFIRReport')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 TheDFIRReport <span class="view-icon">👁</span></td>
+            <td>0</td>
+            <td><div class="bar" style="width:0px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('ShadowServer')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 ShadowServer <span class="view-icon">👁</span></td>
+            <td>0</td>
+            <td><div class="bar" style="width:0px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('falconfeedsio')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 falconfeedsio <span class="view-icon">👁</span></td>
+            <td>0</td>
+            <td><div class="bar" style="width:0px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('DarkWebInformer')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 DarkWebInformer <span class="view-icon">👁</span></td>
+            <td>0</td>
+            <td><div class="bar" style="width:0px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:47</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('UK_Daniel_Card')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 UK_Daniel_Card <span class="view-icon">👁</span></td>
+            <td>0</td>
+            <td><div class="bar" style="width:0px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:48</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('UndercodeNews')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 UndercodeNews <span class="view-icon">👁</span></td>
+            <td>0</td>
+            <td><div class="bar" style="width:0px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:48</td>
+        </tr>
+        <tr class="clickable-row" data-platform="mastodon" onclick="openModal('0xor0ne')" title="클릭하여 트윗 보기">
+            <td>🐘 👤 0xor0ne <span class="view-icon">👁</span></td>
+            <td>0</td>
+            <td><div class="bar" style="width:0px"></div></td>
+            <td><span class="method-badge">mastodon_api</span></td>
+            <td class="time">2027-01-02 08:48</td>
+        </tr></tbody>
+    </table>
+  </section>
+
+  <footer>
+    X Threat Intelligence Crawler · GitHub Actions 자동 업데이트 · 2027-01-02 17:48 KST
+  </footer>
+</div>
+
+<!-- 트윗 모달 -->
+<div class="modal-overlay" id="tweetModal" onclick="handleOverlayClick(event)">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3 id="modalTitle">트윗 목록</h3>
+      <button class="close-btn" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+const MODAL_DATA = {"TheHackerWire": {"title": "🐘 👤 TheHackerWire", "type": "account", "tweets": [{"text": "🔴 CVE-2026-163815 - Critical (9.9) A security vulnerability has been detected in TRENDnet TEW-752DRU 1.03B01. This affects an unknown part of the component WAN Handler. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit ha... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-163815/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117891133222088954", "date": "2027-01-02T07:45:34.183Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-163814 - Critical (9.9) A weakness has been identified in TRENDnet TEW-752DRU 1.03B01. Affected by this issue is some unknown functionality of the file /htdocs/cgibin of the component SEAMA Firmware Upload Handler. Executing a manipulation can lead to file inclusion. The... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-163814/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117891014784180520", "date": "2027-01-02T07:15:26.978Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-163802 - Critical (10) A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os command injection. The attack can be launched remotely. Th... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-163802/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117889363650440482", "date": "2027-01-02T00:15:32.921Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-156503 - Critical (9.8) The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the &#39;language&#39; parameter of trp-ajax.php. This is due to p... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-156503/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117888835304464265", "date": "2027-01-01T22:01:10.741Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-163799 - Critical (9.9) A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the argument cmd leads to os command injection. It is possible ... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-163799/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117888834143043776", "date": "2027-01-01T22:00:53.132Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-163973 - Critical (9.8) Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials. Attackers can register an allowlisted interpr... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-163973/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117888127469985555", "date": "2027-01-01T19:01:10.057Z", "platform": "mastodon"}, {"text": "🔴 CVE-2027-26760 - Critical (9.8) drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attackers can send requests to the... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2027-26760/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117888126244304637", "date": "2027-01-01T19:00:51.367Z", "platform": "mastodon"}, {"text": "🔴 CVE-2027-26730 - Critical (9.8) Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and delete_image handlers that allows unauthenticated attackers to read and delete arbitrary files via the path parameter. Attackers can send GET or DELETE re... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2027-26730/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117887834628716405", "date": "2027-01-01T17:46:41.706Z", "platform": "mastodon"}, {"text": "🔴 CVE-2027-26756 - Critical (9.8) Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiController and SliderAssetsController that allows unauthenticated attackers to change plugin configuration and read files. Attackers ca... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2027-26756/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117887833357316765", "date": "2027-01-01T17:46:22.240Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-163905 - Critical (9.8) NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.__collection override. Attac... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-163905/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117887596551826444", "date": "2027-01-01T16:46:08.883Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-160013 - Critical (9.9) Improper Control of Generation of Code (&#39;Code Injection&#39;) vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Remote Code Inclusion.This issue affects Contest Gallery: from n/a before 35.0.3. 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-160013/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117887065005107249", "date": "2027-01-01T14:30:58.115Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-156884 - Critical (9.8) Pexip Infinity before 41.3, plus 42.0 and 42.1, is affected by improper input validation that allows a remote attacker to trigger an abort or execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node. 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-156884/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117885532091636997", "date": "2027-01-01T08:01:07.919Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-163740 - Critical (9.8) Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a login name, including an admi... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-163740/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117884468476124751", "date": "2027-01-01T03:30:38.281Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-162960 - Critical (10) A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod_form.so. The manipulation of the argument command/ping_times/ping_size leads to os command injection. Remo... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-162960/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117883937595324148", "date": "2027-01-01T01:15:37.628Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-162950 - Critical (9.9) A weakness has been identified in Tenda AC15 15.03.05.19. Affected by this vulnerability is the function fromSetWirelessRepeat of the file /goform/WifiExtraSet. This manipulation of the argument wpapsk_crypto causes buffer overflow. Remote exploit... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-162950/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117883228648387973", "date": "2026-12-31T22:15:19.964Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-163672 - Critical (9.8) Improper neutralization of special elements used in an SQL command (&#39;SQL injection&#39;) vulnerability in eanygo SadernT. This issue affects SadernT: 4.2.27.25 and earlier. 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-163672/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117882875699410873", "date": "2026-12-31T20:45:34.386Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-163630 - Critical (9.8) imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge login tokens using a default, publicly published jwt_secret value. Attackers can sign HS256 tokens for any user id to im... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-163630/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117882698564365979", "date": "2026-12-31T20:00:31.511Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-163604 - Critical (9.8) In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToAssets, relatedToCategories, relatedToTags and relatedToUsers GraphQL arguments to the element type’s resolver... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-163604/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117882344445489196", "date": "2026-12-31T18:30:28.115Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-163465 - Critical (9.8) Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes of backend/api/plugins_api.py because /api/plugins is absent from the auth_guard protected prefix lists. Unauthenticated remote attackers can start, s... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-163465/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117881815467687516", "date": "2026-12-31T16:15:56.534Z", "platform": "mastodon"}, {"text": "🔴 CVE-2026-163464 - Critical (9.8) Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. Attackers can submit a plan that swarm ... 🔗 https://www. thehackerwire.com/vulnerabilit y/CVE-2026-163464/ # CVE # vulnerability # infosec # cybersecurity # security # Tenda # patchstack", "username": "TheHackerWire", "link": "https://mastodon.social/@thehackerwire/117881814419101688", "date": "2026-12-31T16:15:40.545Z", "platform": "mastodon"}]}, "eyalestrin": {"title": "🐘 👤 eyalestrin", "type": "account", "tweets": [{"text": "Anthropic admits sharing Claude chat titles and users&#39; location data with a third party http:// dlvr.it/TWwB5D # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117891298158298357", "date": "2027-01-02T08:27:30.918Z", "platform": "mastodon"}, {"text": "Anthropic / Claude Privacy Rights &amp; GDPR Toolkit http:// dlvr.it/TWwB5B # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117891298109362058", "date": "2027-01-02T08:27:30.156Z", "platform": "mastodon"}, {"text": "OpenAI admits Codex uploaded developers&#39; code even with analytics turned off http:// dlvr.it/TWwB59 # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117891298064488952", "date": "2027-01-02T08:27:29.471Z", "platform": "mastodon"}, {"text": "Removing a fraud prevention test from Claude http:// dlvr.it/TWwB58 # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117891298019075228", "date": "2027-01-02T08:27:28.801Z", "platform": "mastodon"}, {"text": "ProjectDiscovery Supply Chain Incident: What Nuclei Templates v10.5.6 and nuclei-action@v3 Exposed http:// dlvr.it/TWwB57 # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117891297922396252", "date": "2027-01-02T08:27:27.319Z", "platform": "mastodon"}, {"text": "Physical AI’s big year came with warning signs of a possible slowdown http:// dlvr.it/TWwB56 # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117891297865601479", "date": "2027-01-02T08:27:26.437Z", "platform": "mastodon"}, {"text": "Intelligence as a Resource: How exactly should we think about artificial intelligence? http:// dlvr.it/TWwB55 # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117891297819332576", "date": "2027-01-02T08:27:25.739Z", "platform": "mastodon"}, {"text": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York’s RAISE Act http:// dlvr.it/TWwB51 # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117891297780089041", "date": "2027-01-02T08:27:25.136Z", "platform": "mastodon"}, {"text": "The LLM Should Write the Machine, Not Be the Machine: Why Pure-Agent AI SOCs Will Lose http:// dlvr.it/TWwB4k # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117891297720432015", "date": "2027-01-02T08:27:24.221Z", "platform": "mastodon"}, {"text": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions http:// dlvr.it/TWvgHB # appsec", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117885617905745671", "date": "2027-01-01T08:22:57.264Z", "platform": "mastodon"}, {"text": "NemesIIS (CVE-2026-142748): 6 Findings From Week One http:// dlvr.it/TWvfpd # patchmanagement", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117885585298285995", "date": "2027-01-01T08:14:39.593Z", "platform": "mastodon"}, {"text": "Microsoft is retiring Communities in Teams for personal users http:// dlvr.it/TWvfk3 # messaging", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117885581343625288", "date": "2027-01-01T08:13:39.240Z", "platform": "mastodon"}, {"text": "How ready are organizations for the reality of agentic AI? http:// dlvr.it/TWvfQp # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117885567942836219", "date": "2027-01-01T08:10:14.755Z", "platform": "mastodon"}, {"text": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash http:// dlvr.it/TWvfQl # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117885567901297453", "date": "2027-01-01T08:10:14.126Z", "platform": "mastodon"}, {"text": "ChatGPT Desktop uploads local code with training and analytics off http:// dlvr.it/TWvfQd # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117885567806076439", "date": "2027-01-01T08:10:12.675Z", "platform": "mastodon"}, {"text": "Kimi K3.2 Flash now available on Amazon Bedrock http:// dlvr.it/TWvfQR # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117885567594110356", "date": "2027-01-01T08:10:09.439Z", "platform": "mastodon"}, {"text": "The State of LLMs 2026: What Changed, What Worked, and What’s Next http:// dlvr.it/TWvfQQ # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117885567547305971", "date": "2027-01-01T08:10:08.721Z", "platform": "mastodon"}, {"text": "Building AI agents with NVIDIA on AWS http:// dlvr.it/TWvfQF # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117885567477757741", "date": "2027-01-01T08:10:07.677Z", "platform": "mastodon"}, {"text": "Faster, fairer, more accurate: Digital transformation and AI in tax http:// dlvr.it/TWvfNX # machinelearning # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117885567407503919", "date": "2027-01-01T08:10:06.588Z", "platform": "mastodon"}, {"text": "Weekly news update - 1.1.2027 http:// dlvr.it/TWvdj2 # cloud # cybersecurity # ai", "username": "eyalestrin", "link": "https://mastodon.social/@eyalestrin/117885547443297389", "date": "2027-01-01T08:05:01.955Z", "platform": "mastodon"}]}, "elhackernet": {"title": "🐘 👤 elhackernet", "type": "account", "tweets": [{"text": "Fallos en la gestión de datos de usuarios en Anthropic https:// blog.elhacker.net/2027/01/fall os-en-la-gestion-de-datos-de.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117890835332120962", "date": "2027-01-02T06:29:48.735Z", "platform": "mastodon"}, {"text": "iPhone 3G convertido en servidor web https:// blog.elhacker.net/2027/01/ipho ne-3g-convertido-en-servidor-web.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117890721285137412", "date": "2027-01-02T06:00:48.518Z", "platform": "mastodon"}, {"text": "Los robots humanoides Optimus Gen 3 de Tesla progresan adecuadamente https:// blog.elhacker.net/2027/01/los- robots-humanoides-optimus-gen-3-de.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117890363522008946", "date": "2027-01-02T04:29:49.484Z", "platform": "mastodon"}, {"text": "Colorful lanza RTX 5080 Mini para PC compactos https:// blog.elhacker.net/2027/01/colo rful-lanza-rtx-5080-mini-para-pc.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117890127568705736", "date": "2027-01-02T03:29:49.123Z", "platform": "mastodon"}, {"text": "Ultracopier es una app gratuita para copiar archivos grandes https:// blog.elhacker.net/2027/01/ultr acopier-es-una-app-gratuita-para.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117889777640425006", "date": "2027-01-02T02:00:49.641Z", "platform": "mastodon"}, {"text": "WizTeee es una app gratuita de gestión almacenamiento para Windows 11 https:// blog.elhacker.net/2027/01/wizt eee-es-una-app-gratuita-de-gestion.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117889533780761118", "date": "2027-01-02T00:58:48.638Z", "platform": "mastodon"}, {"text": "Ciberdelincuentes ponen en el punto de mira el código de las IA: Anthropic confirma haber detenido diversos ataques https:// blog.elhacker.net/2027/01/cibe rdelincuentes-ponen-en-el-punto-de.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117889305765853823", "date": "2027-01-02T00:00:49.406Z", "platform": "mastodon"}, {"text": "Roban 43,8 GB de datos fingiendo ser soporte técnico en 80 minutos https:// blog.elhacker.net/2027/01/roba n-438-gb-de-datos-fingiendo-ser.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117889297900736368", "date": "2027-01-01T23:58:49.393Z", "platform": "mastodon"}, {"text": "Futuro de las apps prohibidas en Android https:// blog.elhacker.net/2027/01/futu ro-de-las-apps-prohibidas-en-android.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117889069838185856", "date": "2027-01-01T23:00:49.435Z", "platform": "mastodon"}, {"text": "IA de Microsoft: 15 predicciones sobre el mayor desafío humano https:// blog.elhacker.net/2027/01/ia-d e-microsoft-15-predicciones-sobre.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117888947962376650", "date": "2027-01-01T22:29:49.757Z", "platform": "mastodon"}, {"text": "Cae el precio de la RAM DDR4 en China https:// blog.elhacker.net/2027/01/cae- el-precio-de-la-ram-ddr4-en-china.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117888833900905220", "date": "2027-01-01T22:00:49.318Z", "platform": "mastodon"}, {"text": "Herramienta gratuita para usar periféricos de Windows en Linux https:// blog.elhacker.net/2027/01/herr amienta-gratuita-para-usar.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117888712047909053", "date": "2027-01-01T21:29:49.988Z", "platform": "mastodon"}, {"text": "Logran colisiones MD5 y SHA-1 simultáneas https:// blog.elhacker.net/2027/01/logr an-colisiones-md5-y-sha-1.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117888476085385190", "date": "2027-01-01T20:29:49.487Z", "platform": "mastodon"}, {"text": "Imagen invisible de 1 píxel activa skimmer de tarjetas oculto en fuente CSS falsa; JavaScript disfrazado roba datos permitiendo la compra https:// blog.elhacker.net/2027/01/imag en-invisible-de-1-pixel-activa.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117888362092605734", "date": "2027-01-01T20:00:50.095Z", "platform": "mastodon"}, {"text": "Ejército de EEUU busca sustituir USB-C por conector ultra resistente https:// blog.elhacker.net/2027/01/ejer cito-de-eeuu-busca-sustituir-usb-c.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117888354204033895", "date": "2027-01-01T19:58:49.724Z", "platform": "mastodon"}, {"text": "AMD extenderá socket AM4 hasta 2027 https:// blog.elhacker.net/2027/01/amd- extendera-socket-am4-hasta-2027.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117888354203979798", "date": "2027-01-01T19:58:49.723Z", "platform": "mastodon"}, {"text": "LibreCodec añade soporte nativo gratuito en Windows para HEVC, AV1 y cientos de formatos, sustituyendo a los packs de códecs comunitarios https:// blog.elhacker.net/2027/01/libr ecodec-anade-soporte-nativo.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117888126184101025", "date": "2027-01-01T19:00:50.416Z", "platform": "mastodon"}, {"text": "Enlaces sobre el Programa Artemisa de la NASA https:// blog.elhacker.net/2027/01/enla ces-sobre-el-programa-artemisa-de.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117888118297614663", "date": "2027-01-01T18:58:50.078Z", "platform": "mastodon"}, {"text": "Una compañía ha creado un electrodoméstico equipado con dos RTX 4090 para aprovechar un recurso que normalmente desperdiciamos https:// blog.elhacker.net/2027/01/una- compania-ha-creado-un.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117888004314475326", "date": "2027-01-01T18:29:50.832Z", "platform": "mastodon"}, {"text": "Cable Corsair anula garantía de Radeon RX 9070 XT https:// blog.elhacker.net/2027/01/cabl e-corsair-anula-garantia-de-radeon.html", "username": "elhackernet", "link": "https://infosec.exchange/@elhackernet/117887768363881683", "date": "2027-01-01T17:29:50.512Z", "platform": "mastodon"}]}, "GossiTheDog": {"title": "🐘 👤 GossiTheDog", "type": "account", "tweets": [{"text": "WSJ reports tonight’s strikes objectives included the assassination of Iranian Supreme Leader Mojtaba Khamenei. If they succeeded, I’m sure another won’t turn up. /s", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117889357102690288", "date": "2027-01-02T00:13:52.742Z", "platform": "mastodon"}, {"text": "Trump’s “Truth” Social post on why he ordered bombing of Iran is unhinged. He claims the reason for bombing Iran is “a rapid development of chemical weapons, including plans to disperse aerosolized fentanyl over large population centers.&quot; America needs to elect better leaders.", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117889310091240065", "date": "2027-01-02T00:01:55.404Z", "platform": "mastodon"}, {"text": "The US and Israel are bombing Iran again as it went so well last time. https://www. bbc.co.uk/news/live/cm9wwgg2vn k9t", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117889106306355066", "date": "2027-01-01T23:10:05.895Z", "platform": "mastodon"}, {"text": "RE: https:// mastodon.social/@ErikJonker/11 7888106460297548 Intersolve is still offline after being hacked a month ago.", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117888116692249618", "date": "2027-01-01T18:58:25.582Z", "platform": "mastodon"}, {"text": "Defence Discount Service is also offline. They haven’t notified customers of a cybersecurity incident. I’m told it’s definitely a cybersecurity incident their end too. https://www. defencediscountservice.co.uk/ The Defence Discount Service (DDS) is the official UK Ministry of Defence discount programme offering online codes, shopping cards, and high street deals for the Armed Forces community. HT @ ReadyPlayer80s", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117887972352452147", "date": "2027-01-01T18:21:43.133Z", "platform": "mastodon"}, {"text": "RE: https:// techhub.social/@Techmeme/11788 7896458381405 Plaud has been breached, it’s an AI note-taking hardware and app which records workplaces - 3 million customers’ recordings have been taken. I’ve been told this one is an AOF incident against a vibe coded API they implemented.", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117887956568190734", "date": "2027-01-01T18:17:42.283Z", "platform": "mastodon"}, {"text": "They haven’t notified customers of a cybersecurity issue via email, instead in a Facebook post. Their website is offline, says they have an “issue”.", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117887921805264695", "date": "2027-01-01T18:08:51.842Z", "platform": "mastodon"}, {"text": "RE: https:// cyberplace.social/@ReadyPlayer 80s/117887862266837545 Blue Light Card, a UK discount and rewards service for emergency services, NHS, social care workers, teachers, and the armed forces, has a cybersecurity incident.", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117887915412825795", "date": "2027-01-01T18:07:14.302Z", "platform": "mastodon"}, {"text": "Btw the really big short to medium term problem with Agentic Offensive Frameworks is going to be Small to Medium sized businesses. They’ve been told all they need is CrowdStrike and some AI flashing box - Darktrace or the like. That doesn’t protect them from people walking in the front door of their webapps. At the minute, e-crime groups are focused on big brands, banks, governments etc. They will move on to SMBs this year. Who’ve been set up for failure.", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117887423378536944", "date": "2027-01-01T16:02:06.453Z", "platform": "mastodon"}, {"text": "IR firms have, frankly, been morphed into cover-up firms by their clients - to hide the scale of the problem by making sure nobody knows what is happening. That has consequences. It’s been a race to the bottom for some time for everybody involved to trouser the profits of living in a house of lies. I think we’re going to hit the bottom. The cyber industry is largely a result of failing up - more breaches more profits. I’m not sure that should or will happen any more.", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117887385762497099", "date": "2027-01-01T15:52:32.478Z", "platform": "mastodon"}, {"text": "I do need to blog about this at some point. Cybersecurity, at its core, is misunderstood and poorly prioritised by management in terms of risk. It’s a global problem. There’s a severe lack of diverse thought and operational knowledge. Most organisations still cannot accurately tell you what webapps they have internet facing, or which APIs they have. Even the ones with $50m a year security spend. Most WAFs are still not deployed, or in monitor mode.", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117887370802244695", "date": "2027-01-01T15:48:44.203Z", "platform": "mastodon"}, {"text": "RE: https:// infosec.exchange/@hacks4pancak es/117885032064650837 This is a good thread which contextualises recent big ‘AI breaches’.", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117887337697716695", "date": "2027-01-01T15:40:19.069Z", "platform": "mastodon"}, {"text": "RE: https:// cyberplace.social/@cybervisser /117880885132992556 I call this The Silent Cartographer. Which is, yes, also the name of a Halo level. AOFs currently are simultaneously really dumb and kinda clever. A toddler who can read, wandering around your house, looking for the doors that say toys.", "username": "GossiTheDog", "link": "https://cyberplace.social/@GossiTheDog/117886155848534759", "date": "2027-01-01T10:39:45.481Z", "platform": "mastodon"}]}, "vuldb": {"title": "🐘 👤 vuldb", "type": "account", "tweets": [{"text": "📡 New indicators for: php.shin_webshell (+1), Vidar (+1), NjRAT (+1), Sliver (+2), Ngioweb (+2), Aisuru (+1) and pupy (+1). https:// vuldb.com/actor # apt # cti # ioc", "username": "vuldb", "link": "https://infosec.exchange/@vuldb/117890426684627711", "date": "2027-01-02T04:45:53.271Z", "platform": "mastodon"}, {"text": "⚠️ The severity is increased for this new vulnerability affecting D-Link DIR-X1550 (CVE-2026-163989) https:// vuldb.com/vuln/468654", "username": "vuldb", "link": "https://infosec.exchange/@vuldb/117888249273091014", "date": "2027-01-01T19:32:08.605Z", "platform": "mastodon"}, {"text": "⚠️ A new vulnerability with increased severity was disclosed for D-Link DAP-1360 (CVE-2026-163801) https:// vuldb.com/vuln/468422", "username": "vuldb", "link": "https://infosec.exchange/@vuldb/117886868066168019", "date": "2027-01-01T13:40:53.111Z", "platform": "mastodon"}, {"text": "📈 In the last month we have added 21&#39;432 new vulnerabilities to the database https:// vuldb.com/vulns/recent # vuldb # stats", "username": "vuldb", "link": "https://infosec.exchange/@vuldb/117886137644965808", "date": "2027-01-01T10:35:07.719Z", "platform": "mastodon"}, {"text": "⚠️ A severe vulnerability was disclosed for D-Link DCS-932L (CVE-2026-163802) https:// vuldb.com/vuln/468423", "username": "vuldb", "link": "https://infosec.exchange/@vuldb/117885970837856964", "date": "2027-01-01T09:52:42.442Z", "platform": "mastodon"}, {"text": "⚠️ We have just added an important vulnerability affecting D-Link DAP-1360 (CVE-2026-163799) https:// vuldb.com/vuln/468420", "username": "vuldb", "link": "https://infosec.exchange/@vuldb/117885918318694064", "date": "2027-01-01T09:39:21.064Z", "platform": "mastodon"}, {"text": "⚠️ A severe vulnerability was disclosed for uFTP Project uFTP (CVE-2026-163731) https:// vuldb.com/vuln/468338", "username": "vuldb", "link": "https://infosec.exchange/@vuldb/117885652944345146", "date": "2027-01-01T08:31:51.772Z", "platform": "mastodon"}, {"text": "⚠️ A new vulnerability with increased severity was disclosed for DroneBridge for ESP32 (CVE-2026-163716) https:// vuldb.com/vuln/468322", "username": "vuldb", "link": "https://infosec.exchange/@vuldb/117885109568195738", "date": "2027-01-01T06:13:40.511Z", "platform": "mastodon"}, {"text": "📡 Updated threat actors: STOP (+2), Vidar (+3), Bashlite (+1), AdaptixC2 (+9), Sliver (+1), NjRAT (+2) and BTMOB RAT (+2). https:// vuldb.com/actor # apt # cti # ioc", "username": "vuldb", "link": "https://infosec.exchange/@vuldb/117884774910297748", "date": "2027-01-01T04:48:34.038Z", "platform": "mastodon"}, {"text": "⚠️ A new vulnerability with increased severity was disclosed for Red Hat Enterprise Linux (CVE-2026-154266) https:// vuldb.com/vuln/467932", "username": "vuldb", "link": "https://infosec.exchange/@vuldb/117882997401777244", "date": "2026-12-31T21:16:31.407Z", "platform": "mastodon"}, {"text": "⚠️ A severe vulnerability was disclosed for Red Hat Ansible Automation Platform (CVE-2026-146619) https:// vuldb.com/vuln/468093", "username": "vuldb", "link": "https://infosec.exchange/@vuldb/117881198839507937", "date": "2026-12-31T13:39:07.526Z", "platform": "mastodon"}]}, "securityaffairs": {"title": "🐘 👤 securityaffairs", "type": "account", "tweets": [{"text": "# Zoho Confirms Employee Credentials Stolen in Social Engineering Attack https:// securityaffairs.com/207037/dat a-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html # securityaffairs # malware", "username": "securityaffairs", "link": "https://infosec.exchange/@securityaffairs/117888649113651169", "date": "2027-01-01T21:13:49.689Z", "platform": "mastodon"}, {"text": "# Linux /VC2: A New # IoT # Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control https:// securityaffairs.com/207026/mal ware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html # securityaffairs # malware", "username": "securityaffairs", "link": "https://infosec.exchange/@securityaffairs/117888103374778637", "date": "2027-01-01T18:55:02.375Z", "platform": "mastodon"}, {"text": "U.S. # CISA adds # Halo Service Solutions HaloPSA flaw to its Known Exploited Vulnerabilities catalog https:// securityaffairs.com/207013/hac king/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html # securityaffairs # privacy # Halo2Shell", "username": "securityaffairs", "link": "https://infosec.exchange/@securityaffairs/117888009233872915", "date": "2027-01-01T18:31:05.899Z", "platform": "mastodon"}, {"text": "# North # Korea , Where # Cybercrime Pays the State&#39;s Bills https:// securityaffairs.com/207000/cyb er-crime/north-korea-where-cybercrime-pays-the-states-bills.html # securityaffairs # privacy", "username": "securityaffairs", "link": "https://infosec.exchange/@securityaffairs/117887657168943357", "date": "2027-01-01T17:01:33.815Z", "platform": "mastodon"}, {"text": "# Anthropic Admits Sharing Claude Users&#39; Chat Titles and Location Data With Fraud Detection Vendor https:// securityaffairs.com/206990/cyb er-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html # securityaffairs # privacy", "username": "securityaffairs", "link": "https://infosec.exchange/@securityaffairs/117886627407850927", "date": "2027-01-01T12:39:40.907Z", "platform": "mastodon"}, {"text": "Cyberattacks Disrupt Services of # European # Banks https:// securityaffairs.com/206979/cyb er-crime/cyberattacks-disrupt-services-of-european-banks.html # securityaffairs # hacking", "username": "securityaffairs", "link": "https://infosec.exchange/@securityaffairs/117886379689848050", "date": "2027-01-01T11:36:41.032Z", "platform": "mastodon"}, {"text": "# AI Giants Under Attack: # Google Suffers Data Theft, # Anthropic Stops Intrusion https:// securityaffairs.com/206971/ai/ ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html # securityaffairs # hacking", "username": "securityaffairs", "link": "https://infosec.exchange/@securityaffairs/117882282331043447", "date": "2026-12-31T18:14:40.297Z", "platform": "mastodon"}, {"text": "U.S. # CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog https:// securityaffairs.com/206961/sec urity/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html # securityaffairs # hacking", "username": "securityaffairs", "link": "https://infosec.exchange/@securityaffairs/117881558525683365", "date": "2026-12-31T15:10:35.903Z", "platform": "mastodon"}, {"text": "US Warns of New AI-Driven Risks to # Encryption and Urges Faster # Post -#Quantum Migration https:// securityaffairs.com/206951/sec urity/us-warns-of-new-ai-driven-risks-to-encryption-and-urges-faster-post-quantum-migration.html # securityaffairs # hacking", "username": "securityaffairs", "link": "https://infosec.exchange/@securityaffairs/117880478246778044", "date": "2026-12-31T10:35:52.157Z", "platform": "mastodon"}]}, "codabar": {"title": "🐘 👤 codabar", "type": "account", "tweets": [{"text": "2027-01-02_07-04-08 # ddosia # noname057 The listed sites indicate that NoName057(16)’s DDoS activity targeted Italy, particularly the maritime transport and tourism sectors, including port terminal operators, marinas and cruise services. Other targets included local government services and regional development finance. check on: https:// 42de.it", "username": "codabar", "link": "https://infosec.exchange/@codabar/117890762151462858", "date": "2027-01-02T06:11:12.089Z", "platform": "mastodon"}, {"text": "2027-01-01_17-40-07 # ddosia # noname057 The listed targets suggest a focus on Germany, particularly public transport and municipal services, including rail, buses, utilities, parking and telecommunications. Other targeted sectors include freight and logistics, shipbuilding and defense-related manufacturing. The sites also include customer, employee and remote-access portals. check on: https:// 42de.it", "username": "codabar", "link": "https://infosec.exchange/@codabar/117887603964108503", "date": "2027-01-01T16:48:01.972Z", "platform": "mastodon"}, {"text": "2027-01-01_11-04-08 # ddosia # noname057 The listed sites indicate a focus on Germany, particularly the maritime, shipbuilding and logistics sectors. Other targets include public transport operators, municipal utilities and telecommunications services, as well as a defense vehicle manufacturer. The affected sites include corporate websites and customer, employee and operational portals. check on: https:// 42de.it", "username": "codabar", "link": "https://infosec.exchange/@codabar/117886024553326553", "date": "2027-01-01T10:06:22.077Z", "platform": "mastodon"}, {"text": "2027-01-01_07-06-08 # ddosia # noname057 The listed websites reportedly targeted by NoName057(16) are primarily associated with Germany. They span the defence and shipbuilding industries, public transport, freight and logistics, municipal utilities, telecommunications, parking services and business associations. The list indicates targeting but does not establish whether the attacks caused disruption. check on: https:// 42de.it", "username": "codabar", "link": "https://infosec.exchange/@codabar/117885092893872101", "date": "2027-01-01T06:09:26.082Z", "platform": "mastodon"}, {"text": "2026-12-31_11-08-21 # ddosia # noname057 The listed sites indicate a DDoS campaign focused on Italy. Targets span government and parliamentary institutions, the judiciary and law enforcement, a political party, maritime ports and ferry services, rail and urban transport, water utilities, and commercial technology services. check on: https:// 42de.it", "username": "codabar", "link": "https://infosec.exchange/@codabar/117880387853834076", "date": "2026-12-31T10:12:52.870Z", "platform": "mastodon"}, {"text": "2026-12-31_11-02-08 # ddosia # noname057 The listed sites indicate that Italy was the main country targeted in this set of DDoS attacks attributed to NoName057(16). Targets span government and political institutions, maritime ports and ferry services, public transport, water services, and commercial and arbitration organizations. The concentration of port and shipping websites suggests a particular focus on Italy’s maritime transport sector. check on: https:// 42de.it", "username": "codabar", "link": "https://infosec.exchange/@codabar/117880381139962695", "date": "2026-12-31T10:11:10.423Z", "platform": "mastodon"}]}, "_r_netsec": {"title": "🐘 👤 _r_netsec", "type": "account", "tweets": [{"text": "RAGFlow&#39;s Go server exposed admin system-variable routes to ordinary users; changing the sandbox settings allowed root command execution (CVE-2026-162161) https:// ragbleed.com/case/279-ragflow- go-server-system-variables-routes-no-admin-check-sandbox-setting-code-execution", "username": "_r_netsec", "link": "https://infosec.exchange/@_r_netsec/117888066308639636", "date": "2027-01-01T18:45:36.789Z", "platform": "mastodon"}, {"text": "r/netsec monthly discussion &amp; tool thread https://www. reddit.com/r/netsec/comments/1 yyvlhe/rnetsec_monthly_discussion_tool_thread/", "username": "_r_netsec", "link": "https://infosec.exchange/@_r_netsec/117887083245787767", "date": "2027-01-01T14:35:36.439Z", "platform": "mastodon"}, {"text": "Discovering d0wnp0ur: A New iOS 27 Exploit Kit in the Wild https:// blog.report-uri.com/discoverin g-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild/", "username": "_r_netsec", "link": "https://infosec.exchange/@_r_netsec/117882010759790441", "date": "2026-12-31T17:05:36.446Z", "platform": "mastodon"}, {"text": "OpenSSH 10.7 released https:// lwn.net/Articles/1116736", "username": "_r_netsec", "link": "https://infosec.exchange/@_r_netsec/117881224390664227", "date": "2026-12-31T13:45:37.406Z", "platform": "mastodon"}, {"text": "Forensic Audit of Claude&#39;s CNAME-Cloaked Sift Science Beacon (s-cdn.anthropic.com -&gt; b-0.hexagon-cdn.com): Live Dec 29-31 JS Bundle, Cache SHA-256, and TLS SAN Analysis https:// furkangozukara.com/news/anthro pic-claude-sift-science-chat-titles-enterprise/", "username": "_r_netsec", "link": "https://infosec.exchange/@_r_netsec/117881185003798351", "date": "2026-12-31T13:35:36.409Z", "platform": "mastodon"}]}, "briankrebs": {"title": "🐘 👤 briankrebs", "type": "account", "tweets": [{"text": "Meant to add something that iVerify pointed out, which is that exploit kits like this are often stitched into high-traffic websites, one way or another -- sometimes dozens or thousands at a time due to some widespread security weakness. Last month I wrote about how attackers used a security vulnerability in Optimizely to A/B test malware on top websites, wherein the attackers tried to inject Darksword exploits on people visiting the BBC, CNN, Equifax, Ledger, Zoom, etc. https:// krebsonsecurity.com/2026/11/at tackers-used-optimizely-to-a-b-test-malware-on-top-websites/", "username": "briankrebs", "link": "https://infosec.exchange/@briankrebs/117883830357411614", "date": "2027-01-01T00:48:21.301Z", "platform": "mastodon"}, {"text": "RE: https:// infosec.exchange/@briankrebs/1 17877384108850596 Apropos of this question, Apple iOS users please ensure your devices have the latest version you can tolerate. The minimum patched versions are iOS 27.3 or iPadOS 27.3, or iPadOS 26.7.4 for older iPads that cannot upgrade to version 27. The security firms iVerify and report-uri.com say attackers are close to perfecting a Darksword-like exploit kit that can siphon cookies and possibly other sensitive data from vulnerabile iPhones and iPads that merely browse to a hacked or malicious website (this can include any malicious ads running on non-hacked sites). The attackers are leveraging a couple of bugs that Apple fixed in its Dec. 14 release, and they&#39;ve been updating and testing their exploit kit code constantly. Researchers released a working exploit for one of the flaws in Safari a few days ago. Even if you browse with another browser on iOS, don&#39;t put this one off. Happy New Year everyone! They have a site you can visit w/ your iOS device and it&#39;ll tell you if you&#39;re running a vulnerable version. https://www. iverify.com/?ref=blog.report-u ri.com https:// blog.report-uri.com/discoverin g-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild/ https:// d0wnp0ur.com/?ref=blog.report- uri.com", "username": "briankrebs", "link": "https://infosec.exchange/@briankrebs/117883807301851302", "date": "2027-01-01T00:42:29.503Z", "platform": "mastodon"}, {"text": "The &quot;Marlboro Man&quot; Peter Walker died earlier this month at the ripe old age of 99. A little disappointed this obit didn&#39;t mention whether he was ever a smoker. https://www. the-sun.com/entertainment/1751 4883/", "username": "briankrebs", "link": "https://infosec.exchange/@briankrebs/117883703163084692", "date": "2027-01-01T00:16:00.471Z", "platform": "mastodon"}]}, "troyhunt": {"title": "🐘 👤 troyhunt", "type": "account", "tweets": [{"text": "I’m live with @ ScottHelme from Oslo! With one for the new year, anything broken yet? https://www. youtube.com/live/M7lSCI_eFts?i s=uErwoQlYltITa8xA", "username": "troyhunt", "link": "https://infosec.exchange/@troyhunt/117886913404361804", "date": "2027-01-01T13:52:24.867Z", "platform": "mastodon"}, {"text": "Weekly update is up! Live with @ ScottHelme from a cabin in the Norwegian mountains: https://www. troyhunt.com/weekly-update-536/", "username": "troyhunt", "link": "https://infosec.exchange/@troyhunt/117881702807179116", "date": "2026-12-31T15:47:17.464Z", "platform": "mastodon"}, {"text": "RE: https:// infosec.exchange/@ScottHelme/1 17881542992840183 One last bad security incident for 2026: I&#39;ve been travelling with @ ScottHelme and watching him track this exploit. Imagine just visiting a normal, everyday website with an iPhone that&#39;s *almost* fully patched and having it compromise your device. Update iOS *now*!", "username": "troyhunt", "link": "https://infosec.exchange/@troyhunt/117881632271490641", "date": "2026-12-31T15:29:21.174Z", "platform": "mastodon"}]}, "SwiftOnSecurity": {"title": "🐘 👤 SwiftOnSecurity", "type": "account", "tweets": [{"text": "a lotta yall still dont get it ape holders can use multiple slurp juices on a single ape", "username": "SwiftOnSecurity", "link": "https://infosec.exchange/@SwiftOnSecurity/117884817524799897", "date": "2027-01-01T04:59:24.282Z", "platform": "mastodon"}]}, "vxunderground": {"title": "🐘 👤 vxunderground", "type": "account", "tweets": []}, "cyb3rops": {"title": "🐘 👤 cyb3rops", "type": "account", "tweets": []}, "TheDFIRReport": {"title": "🐘 👤 TheDFIRReport", "type": "account", "tweets": []}, "ShadowServer": {"title": "🐘 👤 ShadowServer", "type": "account", "tweets": []}, "falconfeedsio": {"title": "🐘 👤 falconfeedsio", "type": "account", "tweets": []}, "DarkWebInformer": {"title": "🐘 👤 DarkWebInformer", "type": "account", "tweets": []}, "UK_Daniel_Card": {"title": "🐘 👤 UK_Daniel_Card", "type": "account", "tweets": []}, "UndercodeNews": {"title": "🐘 👤 UndercodeNews", "type": "account", "tweets": []}, "0xor0ne": {"title": "🐘 👤 0xor0ne", "type": "account", "tweets": []}};
+
+function filterPlatform(platform, btn) {
+  document.querySelectorAll('.platform-tab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('#summaryTableBody tr').forEach(row => {
+    row.style.display = (platform === 'all' || row.dataset.platform === platform) ? '' : 'none';
+  });
+}
+
+function openModal(targetId) {
+  const data = MODAL_DATA[targetId];
+  if (!data) return;
+
+  document.getElementById('modalTitle').textContent = data.title + ' 수집 트윗';
+  const body = document.getElementById('modalBody');
+
+  if (!data.tweets || data.tweets.length === 0) {
+    body.innerHTML = '<div class="modal-empty">저장된 샘플 트윗이 없습니다.</div>';
+  } else {
+    body.innerHTML = data.tweets.map(t => {
+      const username = t.username || '';
+      const text = (t.text || '').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const link = t.link || '#';
+      const date = (t.date || '').substring(0, 22);
+      const platform = t.platform || 'x';
+      const profileUrl = platform === 'bluesky'
+        ? `https://bsky.app/profile/${username}`
+        : platform === 'mastodon'
+          ? '#'
+          : `https://twitter.com/${username}`;
+      return `<div class="modal-tweet">
+        <div class="modal-tweet-meta">
+          <a class="modal-tweet-user" href="${profileUrl}" target="_blank">@${username}</a>
+          <span class="modal-tweet-date">${date}</span>
+        </div>
+        <div class="modal-tweet-text">${text}</div>
+        <a class="modal-tweet-link" href="${link}" target="_blank">🔗 원문 보기</a>
+      </div>`;
+    }).join('');
+  }
+
+  document.getElementById('tweetModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('tweetModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function handleOverlayClick(e) {
+  if (e.target === document.getElementById('tweetModal')) closeModal();
+}
+
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>
